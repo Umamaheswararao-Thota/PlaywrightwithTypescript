@@ -1,0 +1,3 @@
+Dialog type is: confirm
+Dialog Text: Press a button!
+Output text: You pressed OK!

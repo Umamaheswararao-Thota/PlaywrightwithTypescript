@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="13.350790000000002">
+<testsuite name="dynamicElements.spec.ts" timestamp="2026-05-20T12:58:46.963Z" hostname="chromium" tests="2" failures="0" skipped="0" time="22.58" errors="0">
+<testcase name="Handle Dynamic Elements using Pw Locators" classname="dynamicElements.spec.ts" time="11.501">
+</testcase>
+<testcase name="Handle Dynamic Elements using CSS locator" classname="dynamicElements.spec.ts" time="11.079">
+</testcase>
+</testsuite>
+</testsuites>

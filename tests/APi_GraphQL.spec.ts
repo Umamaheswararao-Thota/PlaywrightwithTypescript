@@ -1,0 +1,235 @@
+// GraphQL_Json API 
+
+// What is GraphQL?
+/* GraphQL is a query language for APIs and a runtime for executing those queries, developed by Facebook
+(Meta) in 2012 and open-sourced in 2015. Think of it as a smarter, more flexible way to talk to a server compared
+to traditional REST APIs.
+Simple Analogy: Imagine going to a restaurant with a REST menu — you order "Meal A" and get everything in the
+combo whether you want it or not. With GraphQL, you tell the chef exactly what you want: "Give me the burger, but
+skip the fries, and add extra sauce." You get precisely what you asked for — nothing more, nothing less. */
+
+// Why is GraphQL Used in Real-World Projects?
+/* n Over-fetching problem solved: REST APIs return too much data. GraphQL lets you request exactly the
+fields you need.
+n Under-fetching problem solved: REST often requires multiple API calls to get related data. 
+GraphQL can fetch it all in one request.
+n Single endpoint: Instead of /users, /posts, /comments — GraphQL uses one endpoint: /graphql
+n Strongly typed schema: Acts as a contract between frontend and backend teams.
+n Self-documenting: The schema itself tells developers what operations are available. */
+// Where Used  Why
+/* Facebook, GitHub, Twitter, Shopify, Netflix -> Production APIs at massive scale
+Mobile applications -> Reduce data usage on slow networks
+Microservices aggregation -> One GraphQL gateway in front of many REST/gRPC services
+QA & Test Automation -> Single POST endpoint makes testing structured and repeatable. */
+
+/* Mentor Tip: GitHub migrated their public API from REST v3 to GraphQL v4 because REST caused clients to make
+6-10 calls just to render a single page. With GraphQL, it dropped to 1. */
+
+// Example GraphQL
+//Playwright provides built-in support for testing and mocking GraphQL APIs in TypeScript by leveraging 
+// its core request fixture and network interception capabilities. 
+
+// 1. Sending GraphQL Requests:
+// Because GraphQL typically uses a single POST endpoint, you can use Playwright’s request.post() method 
+// to send queries and mutations. 
+// Query Example: Define your GraphQL query as a string and pass it within the data object. 
+
+import { test, expect } from '@playwright/test';
+// GraphQL Mocking CRUD Operations
+test('Mocking GraphQL CRUD Operations', async ({ page }) => {
+  // 1. Intercept all POST requests to the GraphQL endpoint
+  await page.route('**/graphql', async (route) => {
+    const request = route.request();
+    const payload = request.postDataJSON();
+    const operationName = payload.operationName;
+    // Simulate "GET" (GraphQL Query)
+    if (operationName === 'GetPost') {
+      return route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          data: { post: { id: '1', title: 'Mocked Get' } }
+        })
+      });
+    }
+
+    // Simulate "POST" (GraphQL Mutation - Create)
+    if (operationName === 'CreatePost') {
+      return route.fulfill({
+        status: 200,
+        body: JSON.stringify({
+          data: { createPost: { id: '2', title: payload.variables.title } }
+        })
+      });
+    }
+
+    // Simulate "PUT/PATCH" (GraphQL Mutation - Update)
+    if (operationName === 'UpdatePost') {
+      return route.fulfill({
+        status: 200,
+        body: JSON.stringify({
+          data: { updatePost: { id: payload.variables.id, title: 'Updated Title' } }
+        })
+      });
+    }
+
+    // Simulate "DELETE" (GraphQL Mutation - Delete)
+    if (operationName === 'DeletePost') {
+      return route.fulfill({
+        status: 200,
+        body: JSON.stringify({
+          data: { deletePost: { success: true } }
+        })
+      });
+    }
+
+    // Fallback: continue the actual request if no mock matches
+    return route.continue();
+  });
+
+   await page.goto('/posts');
+  // Perform your test actions and assertions here...
+});
+
+// POST
+test('fetch user data via graphql', async ({ request }) => {
+  const response = await request.post('https://example.com', {
+    data: {
+      query: `
+        query GetUser($id: ID!) {
+          user(id: $id) {
+            id
+            username
+          }
+        }
+      `,
+      variables: { id: "1" }
+    }
+  });
+
+  const body = await response.json();
+  expect(response.ok()).toBeTruthy();
+  expect(body.data.user.username).toBe('johndoe');
+});
+
+// different login responses for correct and incorrect credentials
+test('Should give different login responses', async ({ page }) => {
+  // We tell Playwright to stop any request to our login page.
+  await page.route('**/api/login', async route => {
+    // We get the information that was sent from the form.
+    const postData = route.request().postDataJSON();
+    // IF the username and password are correct...
+    if (postData.username === 'testuser' && postData.password === 'password123') {
+      // ...THEN we tell the page the login was successful.
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({ message: 'Login successful!' })
+      });
+    } else {
+      // ...OTHERWISE, we tell the page the password was wrong.
+      await route.fulfill({
+        status: 401,
+        contentType: 'application/json',
+        body: JSON.stringify({ message: 'Invalid credentials.' })
+      });
+    }
+  });
+
+  // 1. Navigate to our local login form.
+  await page.goto('http://127.0.0.1:8081/iFrame demo main.html');
+
+  // 2. Click the login button, which sends our mock request.
+  await page.getByRole('button', { name: 'Log In' }).click();
+
+  // 3. Check for the "Login successful!" message on the page.
+  await expect(page.locator('#message')).toHaveText('Login successful!');
+  await expect(page.locator('#message')).toHaveCSS('color', 'rgb(0, 128, 0)');
+});
+
+// showing an error message for an incorrect login
+test('Should show an error message for an incorrect login', async ({ page }) => {
+  await page.route('**/api/login', async route => {
+    await route.fulfill({
+      status: 401,
+      contentType: 'application/json',
+      body: JSON.stringify({ message: 'Invalid credentials.' })
+    });
+  });
+
+  await page.goto('http://127.0.0.1:8081/iFrame demo main.html');
+  await page.locator('#username').fill('wronguser');
+  await page.locator('#password').fill('wrongpassword');
+  await page.getByRole('button', { name: 'Log In' }).click();
+
+  await expect(page.locator('#message')).toHaveText('Invalid credentials.');
+  await expect(page.locator('#message')).toHaveCSS('color', 'rgb(255, 0, 0)');
+});
+
+// simulating a slow network response and showing a loading message
+test('Should show a loading message for a slow network', async ({ page }) => {
+  await page.route('**/api/v1/fruits', async route => {
+    await new Promise(resolve => setTimeout(resolve, 3000));
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify([
+        { id: 71, name: 'Playwright' },
+        { id: 72, name: 'Selenium' },
+      ]),
+    });
+  });
+  
+  await page.goto('https://demo.playwright.dev/api-mocking');
+  
+  // This is the most reliable assertion. Wait for the data to appear.
+  await expect(page.getByText('Playwright')).toBeVisible();
+
+  // Then, confirm the loading message is gone.
+  await expect(page.getByText('Loading...')).toBeHidden();
+});
+
+// Mutations: Mutations are handled similarly, changing the data on the server by sending a mutation 
+// string in the request body. 
+
+// 2. Mocking GraphQL Traffic:
+/* You can intercept frontend GraphQL calls to test UI behavior without a backend. Since all requests 
+often go to the same /graphql URL, you must differentiate them by inspecting the operationName or the query 
+string in the request body. 
+ */
+// Mocking
+test('Using API Mock multi data', async ({ page }) => {
+  // page.route() - intercept network requests and control them
+  await page.route('**/graphql', async (route) => {
+    const requestBody = route.request().postDataJSON();
+    // Differentiate based on the operation name
+    if (requestBody.operationName === 'GetUsers') {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          data: { users: [{ id: 1, name: 'Mocked User' }] }
+        })
+      });
+    } else {
+      await route.continue();
+    }
+  });
+
+});
+
+// 3. Type Safety with Playwright-GraphQL:
+//For larger projects, manually writing query strings can be error-prone. Libraries like playwright-graphql
+// automate this by generating a type-safe client from your schema.
+
+/*  Auto-generation: It uses a CLI to fetch your schema and generate TypeScript types and a client utility.
+ Benefits: Provides autocomplete for operations, removes the need for raw strings, and includes built-in
+ GraphQL Coverage Reporting to track which operations are tested.
+ */
+// 4. Best Practices:
+/* Centralize API Helpers: Create a utility class or Playwright fixture to wrap standard GraphQL calls,
+ making tests more readable and easier to maintain.
+ Handle Headers: Always include required headers like Authorization or Content-Type: application/json
+  in your request configuration.
+ Wait for Responses: Use custom utilities to track in-flight GraphQL requests to prevent flaky tests 
+ that occur when the UI asserts data before the request completes.  */

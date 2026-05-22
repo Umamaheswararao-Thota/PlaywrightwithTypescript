@@ -1,0 +1,2 @@
+Dialog type is: alert
+Dialog Text: I am an alert box!
