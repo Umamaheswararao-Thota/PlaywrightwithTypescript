@@ -3,11 +3,10 @@ All locators in Playwright by default work with elements in Shadow DOM.
 The exceptions are:
 Locating by XPath does not pierce shadow roots.
 */
-
 import { test, expect } from "@playwright/test";
 test('shadow dom', async ({ page }) => {
     await page.goto("https://books-pwakit.appspot.com/")
-    await page.locator('#input').fill("Playwright automation");
+    await page.locator('#input').fill("Playwright automation", { timeout: 10000 });
     await page.keyboard.press("Enter");
     await page.waitForLoadState();
     const booksFound = await page.locator('h2.title').all();
