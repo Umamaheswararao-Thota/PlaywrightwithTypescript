@@ -106,7 +106,7 @@ not.toBeVisible()  Element hidden       await expect(menu).not.toBeVisible(); */
 // 􀀂 ALL ASSERTIONS AUTO-RETRY FOR 5 SECONDS! This eliminates race conditions.
 
 // 8. Common Mobile Test Scenarios:
-// Cross-Device Testing:
+// Cross-Device Testing:// Run same test on Android + iOS
 /*  const devices = [ { name: 'Android', config: devices['Pixel 5'] }, 
  {                    name: 'iOS', config: devices['iPhone 12']
    } ]; 
