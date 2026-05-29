@@ -1,0 +1,2206 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Dropdown.spec.ts >> Booking.com Date Picker Test - Check-in and Check-out
+- Location: tests\Dropdown.spec.ts:41:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.innerText: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('h3[aria-live=\'polite\']').first()
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: "#main"
+      - text: Skip to main content
+    - generic [ref=e7]:
+      - banner [ref=e19]:
+        - generic [ref=e20]:
+          - navigation [ref=e21]:
+            - link [ref=e25] [cursor=pointer]:
+              - /url: https://www.booking.com/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+              - img [ref=e26]
+            - generic [ref=e28]:
+              - button [ref=e30] [cursor=pointer]:
+                - generic [ref=e31]: INR
+              - button [ref=e33] [cursor=pointer]
+              - link [ref=e38] [cursor=pointer]:
+                - /url: https://secure.booking.com/help.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5&source=header&src=profile_contact_cs
+                - img [ref=e41]
+              - link [ref=e43] [cursor=pointer]:
+                - /url: https://join.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&lang=en-us&sid=84e001a37652bf00ab7223d9e0c784e5&utm_medium=frontend&utm_source=topbar
+                - generic [ref=e44]: List your property
+              - link [ref=e45] [cursor=pointer]:
+                - /url: https://account.booking.com/auth/oauth2?client_id=vO1Kblk7xX9tUn2cpZLS&redirect_uri=https%3A%2F%2Fsecure.booking.com%2Flogin.html%3Fop%3Doauth_return&response_type=code&lang=en-us&aid=304142&bkng_action=index&prompt=signin&state=UtcB57K8KQS22yheOzhK707H7yVHjAAmyBidXn7ePYYUl1K8PRDr90a60PQNZKZnv_dOy0ziFZSkMvYb28s0uQiMwoIpylaZIzvVp5Ni6kD-Zwb3EXA3Zv8nf5Zx81mkCJh1Lt7kTa0ymaTH16oLRz2S8yNivlax0jM3TYq5a-gsJywuMwUk_w1YgmhLbn3Hm85yZuOaMTtF1ShCFK7T3vzr-_bKnP27wd4ZzJZCg_AVpnD-ZYnaOohZuFRgGEyoqlsJgFB1H0sEPAzJQDmgQbBWzJ11YZHwl-s%3D*eyJpZCI6InRyYXZlbGxlcl9oZWFkZXIifQ%3D%3D
+                - generic [ref=e46]: Register
+              - link [ref=e48] [cursor=pointer]:
+                - /url: https://account.booking.com/auth/oauth2?client_id=vO1Kblk7xX9tUn2cpZLS&redirect_uri=https%3A%2F%2Fsecure.booking.com%2Flogin.html%3Fop%3Doauth_return&response_type=code&lang=en-us&aid=304142&bkng_action=index&prompt=signin&state=UtcB57K8KQS22yheOzhK707H7yVHjAAmyBidXn7ePYYUl1K8PRDr90a60PQNZKZnv_dOy0ziFZSkMvYb28s0uQiMwoIpylaZIzvVp5Ni6kD-Zwb3EXA3Zv8nf5Zx81mkCJh1Lt7kTa0ymaTH16oLRz2S8yNivlax0jM3TYq5a-gsJywuMwUk_w1YgmhLbn3Hm85yZuOaMTtF1ShCFK7T3vzr-_bKnP27wd4ZzJZCg_AVpnD-ZYnaOohZuFRgGEyoqlsJgFB1H0sEPAzJQDmgQbBWzJ11YZHwl-s%3D*eyJpZCI6InRyYXZlbGxlcl9oZWFkZXIifQ%3D%3D
+                - generic [ref=e49]: Sign in
+          - navigation [ref=e50]:
+            - menubar [ref=e52]:
+              - menuitem [ref=e53] [cursor=pointer]:
+                - generic [ref=e54]:
+                  - img [ref=e56]
+                  - generic [ref=e58]: Stays
+              - menuitem [ref=e59] [cursor=pointer]:
+                - generic [ref=e60]:
+                  - img [ref=e62]
+                  - generic [ref=e64]: Flights
+              - menuitem [ref=e65] [cursor=pointer]:
+                - generic [ref=e66]:
+                  - img [ref=e68]
+                  - generic [ref=e70]: Flight + Hotel
+              - menuitem [ref=e71] [cursor=pointer]:
+                - generic [ref=e72]:
+                  - img [ref=e74]
+                  - generic [ref=e76]: Car rental
+              - menuitem [ref=e77] [cursor=pointer]:
+                - generic [ref=e78]:
+                  - img [ref=e80]
+                  - generic [ref=e82]: Attractions
+              - menuitem [ref=e83] [cursor=pointer]:
+                - generic [ref=e84]:
+                  - img [ref=e86]
+                  - generic [ref=e88]: Airport taxis
+      - main [ref=e89]:
+        - generic [ref=e97]:
+          - generic [ref=e103]:
+            - heading [level=1] [ref=e105]:
+              - generic [ref=e106]: Find your next stay
+            - paragraph [ref=e107]: Search deals on hotels, homes, and much more...
+          - region [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e118]:
+                - img [ref=e121]
+                - combobox [ref=e123]
+              - button [ref=e126] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - img [ref=e129]
+                  - generic [ref=e131]: Check-in date
+                  - generic [ref=e132]: —
+                  - generic [ref=e133]: Check-out date
+              - button [ref=e136] [cursor=pointer]:
+                - generic [ref=e137]:
+                  - img [ref=e139]
+                  - text: 2 adults · 0 children · 1 room
+                - img [ref=e142]
+              - button [ref=e145] [cursor=pointer]:
+                - generic [ref=e146]: Search
+            - group [ref=e147]:
+              - generic [ref=e148]:
+                - checkbox [ref=e149]
+                - generic [ref=e150] [cursor=pointer]:
+                  - img [ref=e153]
+                  - generic [ref=e156]: Add flights to my search
+        - generic [ref=e161]:
+          - generic [ref=e167]:
+            - generic [ref=e169]: Why Booking.com?
+            - generic [ref=e170]:
+              - heading [level=3] [ref=e172]: Book now, pay at the property
+              - paragraph [ref=e173]: FREE cancellation on most rooms
+            - generic [ref=e174]:
+              - heading [level=3] [ref=e176]: 300M+ reviews from fellow travelers
+              - paragraph [ref=e177]: Get trusted information from guests like you
+            - generic [ref=e178]:
+              - heading [level=3] [ref=e180]: 2+ million properties worldwide
+              - paragraph [ref=e181]: Hotels, guest houses, apartments, and more…
+            - generic [ref=e182]:
+              - heading [level=3] [ref=e184]: Trusted 24/7 customer service you can rely on
+              - paragraph [ref=e185]: We're always here to help
+          - generic [ref=e191]:
+            - generic [ref=e192]:
+              - heading [level=2] [ref=e193]: Offers
+              - generic [ref=e194]: Promotions, deals, and special offers for you
+            - generic [ref=e199]:
+              - generic [ref=e201]:
+                - generic [ref=e202]: Escape for less with our Getaway Deals
+                - heading [level=3] [ref=e203]: No catch. Just getaways.
+                - generic [ref=e204]: At least 15% off select stays worldwide – just book and go.
+                - link [ref=e207] [cursor=pointer]:
+                  - /url: https://www.booking.com/dealspage.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&campaign_id=getaway
+                  - generic [ref=e208]: Save with a Getaway Deal
+              - img [ref=e212]
+          - generic [ref=e219]:
+            - generic [ref=e224]:
+              - heading [level=2] [ref=e229]: Browse by property type
+              - generic [ref=e230]:
+                - region [ref=e231]:
+                  - group [ref=e232]:
+                    - link [ref=e233] [cursor=pointer]:
+                      - /url: https://www.booking.com/hotel/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e238]: Hotels
+                  - group [ref=e239]:
+                    - link [ref=e240] [cursor=pointer]:
+                      - /url: https://www.booking.com/apartments/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e245]: Apartments
+                  - group [ref=e246]:
+                    - link [ref=e247] [cursor=pointer]:
+                      - /url: https://www.booking.com/resorts/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e252]: Resorts
+                  - group [ref=e253]:
+                    - link [ref=e254] [cursor=pointer]:
+                      - /url: https://www.booking.com/villas/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e259]: Villas
+                  - group [ref=e260]:
+                    - link [ref=e261] [cursor=pointer]:
+                      - /url: https://www.booking.com/chalet/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e266]: Cabins
+                  - group [ref=e267]:
+                    - link [ref=e268] [cursor=pointer]:
+                      - /url: https://www.booking.com/cottages/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e273]: Cottages
+                  - group [ref=e274]:
+                    - link [ref=e275] [cursor=pointer]:
+                      - /url: https://www.booking.com/glamping/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e280]: Glamping Sites
+                  - group [ref=e281]:
+                    - link [ref=e282] [cursor=pointer]:
+                      - /url: https://www.booking.com/aparthotels/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e287]: Serviced apartments
+                  - group [ref=e288]:
+                    - link [ref=e289] [cursor=pointer]:
+                      - /url: https://www.booking.com/holiday-homes/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e294]: Vacation Homes
+                  - group [ref=e295]:
+                    - link [ref=e296] [cursor=pointer]:
+                      - /url: https://www.booking.com/guest-house/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e301]: Guest Houses
+                  - group [ref=e302]:
+                    - link [ref=e303] [cursor=pointer]:
+                      - /url: https://www.booking.com/hostels/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e308]: Hostels
+                  - group [ref=e309]:
+                    - link [ref=e310] [cursor=pointer]:
+                      - /url: https://www.booking.com/motels/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e315]: Motels
+                  - group [ref=e316]:
+                    - link [ref=e317] [cursor=pointer]:
+                      - /url: https://www.booking.com/bed-and-breakfast/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e322]: B&Bs
+                  - group [ref=e323]:
+                    - link [ref=e324] [cursor=pointer]:
+                      - /url: https://www.booking.com/ryokans/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e329]: Ryokans
+                  - group [ref=e330]:
+                    - link [ref=e331] [cursor=pointer]:
+                      - /url: https://www.booking.com/riad/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e336]: Riads
+                  - group [ref=e337]:
+                    - link [ref=e338] [cursor=pointer]:
+                      - /url: https://www.booking.com/holiday-parks/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e343]: Resort Villages
+                  - group [ref=e344]:
+                    - link [ref=e345] [cursor=pointer]:
+                      - /url: https://www.booking.com/homestay/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e350]: Homestays
+                  - group [ref=e351]:
+                    - link [ref=e352] [cursor=pointer]:
+                      - /url: https://www.booking.com/campings/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e357]: Campgrounds
+                  - group [ref=e358]:
+                    - link [ref=e359] [cursor=pointer]:
+                      - /url: https://www.booking.com/country-houses/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e364]: Country Houses
+                  - group [ref=e365]:
+                    - link [ref=e366] [cursor=pointer]:
+                      - /url: https://www.booking.com/farm-holidays/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e371]: Farm stays
+                  - group [ref=e372]:
+                    - link [ref=e373] [cursor=pointer]:
+                      - /url: https://www.booking.com/boats/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e378]: Boats
+                  - group [ref=e379]:
+                    - link [ref=e380] [cursor=pointer]:
+                      - /url: https://www.booking.com/camp/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e385]: Luxury Tents
+                  - group [ref=e386]:
+                    - link [ref=e387] [cursor=pointer]:
+                      - /url: https://www.booking.com/self-catering/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e392]: Self-Catering Accommodations
+                  - group [ref=e393]:
+                    - link [ref=e394] [cursor=pointer]:
+                      - /url: https://www.booking.com/tiny-house/index.en-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                      - heading [level=3] [ref=e399]: Tiny Houses
+                - button [ref=e400] [cursor=pointer]:
+                  - img [ref=e403]
+            - generic [ref=e409]:
+              - generic [ref=e412]:
+                - heading [level=2] [ref=e413]: Quick and easy trip planner
+                - generic [ref=e414]: Pick a vibe and explore the top destinations in India
+              - navigation [ref=e417]:
+                - list [ref=e419]:
+                  - listitem [ref=e420]:
+                    - button [ref=e421] [cursor=pointer]:
+                      - generic [ref=e423]: Adventure & Exploration
+                  - listitem [ref=e424]:
+                    - button [ref=e425] [cursor=pointer]:
+                      - generic [ref=e427]: Beach Trips
+                  - listitem [ref=e428]:
+                    - button [ref=e429] [cursor=pointer]:
+                      - generic [ref=e431]: Historical Tours
+                  - listitem [ref=e432]:
+                    - button [ref=e433] [cursor=pointer]:
+                      - generic [ref=e435]: Historical Expeditions
+                  - listitem [ref=e436]:
+                    - button [ref=e437] [cursor=pointer]:
+                      - generic [ref=e439]: Wildlife & Nature
+                  - listitem [ref=e440]:
+                    - button [ref=e441] [cursor=pointer]:
+                      - generic [ref=e443]: Shopping
+                  - generic [ref=e445]:
+                    - text: More
+                    - img [ref=e447]
+                  - listitem [ref=e449]:
+                    - button [ref=e450] [cursor=pointer]:
+                      - generic [ref=e452]: Art & Music
+                  - listitem [ref=e453]:
+                    - button [ref=e454] [cursor=pointer]:
+                      - generic [ref=e456]: Gastronomic Experiences
+              - generic [ref=e458]:
+                - region [ref=e459]:
+                  - group [ref=e460]:
+                    - link [ref=e461] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2090174&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e465]:
+                        - heading [level=3] [ref=e466]: Bangalore
+                        - generic [ref=e467]: 499 km away
+                  - group [ref=e468]:
+                    - link [ref=e469] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2108361&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e473]:
+                        - heading [level=3] [ref=e474]: Pune
+                        - generic [ref=e475]: 503 km away
+                  - group [ref=e476]:
+                    - link [ref=e477] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2103041&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e481]:
+                        - heading [level=3] [ref=e482]: Chennai
+                        - generic [ref=e483]: 519 km away
+                  - group [ref=e484]:
+                    - link [ref=e485] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2092174&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e489]:
+                        - heading [level=3] [ref=e490]: Mumbai
+                        - generic [ref=e491]: 621 km away
+                  - group [ref=e492]:
+                    - link [ref=e493] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2098033&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e497]:
+                        - heading [level=3] [ref=e498]: Jaipur
+                        - generic [ref=e499]: 1,094 km away
+                  - group [ref=e500]:
+                    - link [ref=e501] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2109472&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e505]:
+                        - heading [level=3] [ref=e506]: Rishīkesh
+                        - generic [ref=e507]: 1,413 km away
+                  - group [ref=e508]:
+                    - link [ref=e509] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2111367&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e513]:
+                        - heading [level=3] [ref=e514]: Shimla
+                        - generic [ref=e515]: 1,531 km away
+                  - group [ref=e516]:
+                    - link [ref=e517] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2103603&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e521]:
+                        - heading [level=3] [ref=e522]: Manāli
+                        - generic [ref=e523]: 1,657 km away
+                  - group [ref=e524]:
+                    - link [ref=e525] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=900050674&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e529]:
+                        - heading [level=3] [ref=e530]: Guwahati
+                        - generic [ref=e531]: 1,684 km away
+                  - group [ref=e532]:
+                    - link [ref=e533] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2102590&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e537]:
+                        - heading [level=3] [ref=e538]: Leh
+                        - generic [ref=e539]: 1,868 km away
+                - button [ref=e540] [cursor=pointer]:
+                  - img [ref=e543]
+            - generic [ref=e549]:
+              - generic [ref=e553]:
+                - heading [level=2] [ref=e554]: Stay at our top unique properties
+                - generic [ref=e555]: From castles and villas to boats and igloos, we have it all
+              - generic [ref=e556]:
+                - region [ref=e557]:
+                  - group [ref=e558]:
+                    - generic [ref=e559]:
+                      - link [ref=e560] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/fisherman-s-cove.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e565]:
+                          - generic [ref=e566]:
+                            - generic [ref=e567]:
+                              - generic [ref=e568]: Hotel
+                              - img [ref=e570]:
+                                - generic [ref=e571]:
+                                  - img [ref=e573]
+                                  - img [ref=e576]
+                                - generic [ref=e578]:
+                                  - img [ref=e580]
+                                  - img [ref=e583]
+                                - generic [ref=e585]:
+                                  - img [ref=e587]
+                                  - img [ref=e590]
+                                - generic [ref=e592]:
+                                  - img [ref=e594]
+                                  - img [ref=e597]
+                                - generic [ref=e599]:
+                                  - img [ref=e601]
+                                  - img [ref=e604]
+                              - button [ref=e607]:
+                                - img [ref=e608]:
+                                  - img [ref=e609]
+                            - generic [ref=e611]:
+                              - heading [level=3] [ref=e612]: Taj Fisherman’s Cove Resort & Spa, Chennai
+                              - generic [ref=e614]: Mahabalipuram, India
+                            - generic [ref=e616]:
+                              - generic [ref=e617]: "8.2"
+                              - generic [ref=e618]: "8.2"
+                              - generic [ref=e619]:
+                                - generic [ref=e620]: Very Good
+                                - generic [ref=e621]: 708 reviews
+                          - generic [ref=e624]:
+                            - generic [ref=e625]: Starting from
+                            - generic [ref=e627]: ₹ 14,930
+                            - generic [ref=e628]: Price ₹ 14,930
+                      - button [ref=e634] [cursor=pointer]:
+                        - img [ref=e637]
+                  - group [ref=e639]:
+                    - generic [ref=e640]:
+                      - link [ref=e641] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/grand-hyatt-goa.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e646]:
+                          - generic [ref=e647]:
+                            - generic [ref=e648]:
+                              - generic [ref=e649]: Hotel
+                              - img [ref=e651]:
+                                - generic [ref=e652]:
+                                  - img [ref=e654]
+                                  - img [ref=e657]
+                                - generic [ref=e659]:
+                                  - img [ref=e661]
+                                  - img [ref=e664]
+                                - generic [ref=e666]:
+                                  - img [ref=e668]
+                                  - img [ref=e671]
+                                - generic [ref=e673]:
+                                  - img [ref=e675]
+                                  - img [ref=e678]
+                                - generic [ref=e680]:
+                                  - img [ref=e682]
+                                  - img [ref=e685]
+                              - button [ref=e688]:
+                                - img [ref=e689]:
+                                  - img [ref=e690]
+                            - generic [ref=e692]:
+                              - heading [level=3] [ref=e693]: Grand Hyatt Goa
+                              - generic [ref=e695]: Panaji, India
+                            - generic [ref=e697]:
+                              - generic [ref=e698]: "8.8"
+                              - generic [ref=e699]: "8.8"
+                              - generic [ref=e700]:
+                                - generic [ref=e701]: Excellent
+                                - generic [ref=e702]: 811 reviews
+                          - generic [ref=e705]:
+                            - generic [ref=e706]: Starting from
+                            - generic [ref=e708]: ₹ 13,500
+                            - generic [ref=e709]: Price ₹ 13,500
+                      - button [ref=e715] [cursor=pointer]:
+                        - img [ref=e718]
+                  - group [ref=e720]:
+                    - generic [ref=e721]:
+                      - link [ref=e722] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/radisson-resort-temple-bay.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e727]:
+                          - generic [ref=e728]:
+                            - generic [ref=e729]:
+                              - generic [ref=e730]: Resort
+                              - img [ref=e732]:
+                                - generic [ref=e733]:
+                                  - img [ref=e735]
+                                  - img [ref=e738]
+                                - generic [ref=e740]:
+                                  - img [ref=e742]
+                                  - img [ref=e745]
+                                - generic [ref=e747]:
+                                  - img [ref=e749]
+                                  - img [ref=e752]
+                                - generic [ref=e754]:
+                                  - img [ref=e756]
+                                  - img [ref=e759]
+                                - generic [ref=e761]:
+                                  - img [ref=e763]
+                                  - img [ref=e766]
+                              - button [ref=e769]:
+                                - img [ref=e770]:
+                                  - img [ref=e771]
+                            - generic [ref=e773]:
+                              - heading [level=3] [ref=e774]: Radisson Blu Resort Temple Bay Mamallapuram
+                              - generic [ref=e776]: Mahabalipuram, India
+                            - generic [ref=e778]:
+                              - generic [ref=e779]: "8.5"
+                              - generic [ref=e780]: "8.5"
+                              - generic [ref=e781]:
+                                - generic [ref=e782]: Very Good
+                                - generic [ref=e783]: 855 reviews
+                          - generic [ref=e786]:
+                            - generic [ref=e787]: Starting from
+                            - generic [ref=e789]: ₹ 15,000
+                            - generic [ref=e790]: Price ₹ 15,000
+                      - button [ref=e796] [cursor=pointer]:
+                        - img [ref=e799]
+                  - group [ref=e801]:
+                    - generic [ref=e802]:
+                      - link [ref=e803] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/the-oberoi-gurgaon.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e808]:
+                          - generic [ref=e809]:
+                            - generic [ref=e810]:
+                              - generic [ref=e811]: Hotel
+                              - img [ref=e813]:
+                                - generic [ref=e814]:
+                                  - img [ref=e816]
+                                  - img [ref=e819]
+                                - generic [ref=e821]:
+                                  - img [ref=e823]
+                                  - img [ref=e826]
+                                - generic [ref=e828]:
+                                  - img [ref=e830]
+                                  - img [ref=e833]
+                                - generic [ref=e835]:
+                                  - img [ref=e837]
+                                  - img [ref=e840]
+                                - generic [ref=e842]:
+                                  - img [ref=e844]
+                                  - img [ref=e847]
+                              - button [ref=e850]:
+                                - img [ref=e851]:
+                                  - img [ref=e852]
+                              - img [ref=e854]:
+                                - img [ref=e855]
+                            - generic [ref=e860]:
+                              - heading [level=3] [ref=e861]: The Oberoi Gurgaon
+                              - generic [ref=e863]: Gurgaon, India
+                            - generic [ref=e865]:
+                              - generic [ref=e866]: "9.5"
+                              - generic [ref=e867]: "9.5"
+                              - generic [ref=e868]:
+                                - generic [ref=e869]: Exceptional
+                                - generic [ref=e870]: 720 reviews
+                          - generic [ref=e873]:
+                            - generic [ref=e874]: Starting from
+                            - generic [ref=e876]: ₹ 14,500
+                            - generic [ref=e877]: Price ₹ 14,500
+                      - button [ref=e883] [cursor=pointer]:
+                        - img [ref=e886]
+                  - group [ref=e888]:
+                    - generic [ref=e889]:
+                      - link [ref=e890] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/marari-beach-resort.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e895]:
+                          - generic [ref=e896]:
+                            - generic [ref=e897]:
+                              - generic [ref=e898]: Resort
+                              - img [ref=e900]:
+                                - generic [ref=e901]:
+                                  - img [ref=e903]
+                                  - img [ref=e906]
+                                - generic [ref=e908]:
+                                  - img [ref=e910]
+                                  - img [ref=e913]
+                                - generic [ref=e915]:
+                                  - img [ref=e917]
+                                  - img [ref=e920]
+                                - generic [ref=e922]:
+                                  - img [ref=e924]
+                                  - img [ref=e927]
+                                - generic [ref=e929]:
+                                  - img [ref=e931]
+                                  - img [ref=e934]
+                              - button [ref=e937]:
+                                - img [ref=e938]:
+                                  - img [ref=e939]
+                            - generic [ref=e941]:
+                              - heading [level=3] [ref=e942]: Marari Beach Resort Alleppey - A CGH Earth Experience
+                              - generic [ref=e944]: Alleppey, India
+                            - generic [ref=e946]:
+                              - generic [ref=e947]: "9.3"
+                              - generic [ref=e948]: "9.3"
+                              - generic [ref=e949]:
+                                - generic [ref=e950]: Wonderful
+                                - generic [ref=e951]: 425 reviews
+                          - generic [ref=e954]:
+                            - generic [ref=e955]: Starting from
+                            - generic [ref=e957]: ₹ 16,871
+                            - generic [ref=e958]: Price ₹ 16,871
+                      - button [ref=e964] [cursor=pointer]:
+                        - img [ref=e967]
+                  - group [ref=e969]:
+                    - generic [ref=e970]:
+                      - link [ref=e971] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/taj-falaknuma-palace.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e976]:
+                          - generic [ref=e977]:
+                            - generic [ref=e978]:
+                              - generic [ref=e979]: Hotel
+                              - img [ref=e981]:
+                                - generic [ref=e982]:
+                                  - img [ref=e984]
+                                  - img [ref=e987]
+                                - generic [ref=e989]:
+                                  - img [ref=e991]
+                                  - img [ref=e994]
+                                - generic [ref=e996]:
+                                  - img [ref=e998]
+                                  - img [ref=e1001]
+                                - generic [ref=e1003]:
+                                  - img [ref=e1005]
+                                  - img [ref=e1008]
+                                - generic [ref=e1010]:
+                                  - img [ref=e1012]
+                                  - img [ref=e1015]
+                              - button [ref=e1018]:
+                                - img [ref=e1019]:
+                                  - img [ref=e1020]
+                            - generic [ref=e1022]:
+                              - heading [level=3] [ref=e1023]: Taj Falaknuma Palace
+                              - generic [ref=e1025]: Hyderabad, India
+                            - generic [ref=e1027]:
+                              - generic [ref=e1028]: "9.3"
+                              - generic [ref=e1029]: "9.3"
+                              - generic [ref=e1030]:
+                                - generic [ref=e1031]: Wonderful
+                                - generic [ref=e1032]: 191 reviews
+                          - generic [ref=e1035]:
+                            - generic [ref=e1036]: Starting from
+                            - generic [ref=e1037]:
+                              - generic [ref=e1038]: ₹ 27,000
+                              - generic [ref=e1039]: ₹ 24,300
+                            - generic [ref=e1040]: Original price ₹ 27,000. Current price ₹ 24,300.
+                      - button [ref=e1046] [cursor=pointer]:
+                        - img [ref=e1049]
+                  - group [ref=e1051]:
+                    - generic [ref=e1052]:
+                      - link [ref=e1053] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/the-oberoi-udaivilas.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1058]:
+                          - generic [ref=e1059]:
+                            - generic [ref=e1060]:
+                              - generic [ref=e1061]: Resort
+                              - img [ref=e1063]:
+                                - generic [ref=e1064]:
+                                  - img [ref=e1066]
+                                  - img [ref=e1069]
+                                - generic [ref=e1071]:
+                                  - img [ref=e1073]
+                                  - img [ref=e1076]
+                                - generic [ref=e1078]:
+                                  - img [ref=e1080]
+                                  - img [ref=e1083]
+                                - generic [ref=e1085]:
+                                  - img [ref=e1087]
+                                  - img [ref=e1090]
+                                - generic [ref=e1092]:
+                                  - img [ref=e1094]
+                                  - img [ref=e1097]
+                              - button [ref=e1100]:
+                                - img [ref=e1101]:
+                                  - img [ref=e1102]
+                              - img [ref=e1104]:
+                                - img [ref=e1105]
+                            - generic [ref=e1110]:
+                              - heading [level=3] [ref=e1111]: The Oberoi Udaivilas Udaipur
+                              - generic [ref=e1113]: Udaipur, India
+                            - generic [ref=e1115]:
+                              - generic [ref=e1116]: "9.7"
+                              - generic [ref=e1117]: "9.7"
+                              - generic [ref=e1118]:
+                                - generic [ref=e1119]: Exceptional
+                                - generic [ref=e1120]: 208 reviews
+                          - generic [ref=e1123]:
+                            - generic [ref=e1124]: Starting from
+                            - generic [ref=e1126]: ₹ 29,000
+                            - generic [ref=e1127]: Price ₹ 29,000
+                      - button [ref=e1133] [cursor=pointer]:
+                        - img [ref=e1136]
+                  - group [ref=e1138]:
+                    - generic [ref=e1139]:
+                      - link [ref=e1140] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/w-retreat-spa-goa.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1145]:
+                          - generic [ref=e1146]:
+                            - generic [ref=e1147]:
+                              - generic [ref=e1148]: Resort
+                              - img [ref=e1150]:
+                                - generic [ref=e1151]:
+                                  - img [ref=e1153]
+                                  - img [ref=e1156]
+                                - generic [ref=e1158]:
+                                  - img [ref=e1160]
+                                  - img [ref=e1163]
+                                - generic [ref=e1165]:
+                                  - img [ref=e1167]
+                                  - img [ref=e1170]
+                                - generic [ref=e1172]:
+                                  - img [ref=e1174]
+                                  - img [ref=e1177]
+                                - generic [ref=e1179]:
+                                  - img [ref=e1181]
+                                  - img [ref=e1184]
+                              - button [ref=e1187]:
+                                - img [ref=e1188]:
+                                  - img [ref=e1189]
+                            - generic [ref=e1191]:
+                              - heading [level=3] [ref=e1192]: W Goa
+                              - generic [ref=e1194]: Vagator, India
+                            - generic [ref=e1196]:
+                              - generic [ref=e1197]: "8.0"
+                              - generic [ref=e1198]: "8.0"
+                              - generic [ref=e1199]:
+                                - generic [ref=e1200]: Very Good
+                                - generic [ref=e1201]: 214 reviews
+                          - generic [ref=e1204]:
+                            - generic [ref=e1205]: Starting from
+                            - generic [ref=e1207]: ₹ 28,000
+                            - generic [ref=e1208]: Price ₹ 28,000
+                      - button [ref=e1214] [cursor=pointer]:
+                        - img [ref=e1217]
+                  - group [ref=e1219]:
+                    - generic [ref=e1220]:
+                      - link [ref=e1221] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/coconut-village.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1226]:
+                          - generic [ref=e1227]:
+                            - generic [ref=e1228]:
+                              - generic [ref=e1229]: Resort
+                              - img [ref=e1231]:
+                                - generic [ref=e1232]:
+                                  - img [ref=e1234]
+                                  - img [ref=e1237]
+                                - generic [ref=e1239]:
+                                  - img [ref=e1241]
+                                  - img [ref=e1244]
+                                - generic [ref=e1246]:
+                                  - img [ref=e1248]
+                                  - img [ref=e1251]
+                                - generic [ref=e1253]:
+                                  - img [ref=e1255]
+                                  - img [ref=e1258]
+                                - generic [ref=e1260]:
+                                  - img [ref=e1262]
+                                  - img [ref=e1265]
+                              - button [ref=e1268]:
+                                - img [ref=e1269]:
+                                  - img [ref=e1270]
+                            - generic [ref=e1272]:
+                              - heading [level=3] [ref=e1273]: Coconut Lagoon Kumarakom - A CGH Earth Experience
+                              - generic [ref=e1275]: Kumarakom, India
+                            - generic [ref=e1277]:
+                              - generic [ref=e1278]: "9.2"
+                              - generic [ref=e1279]: "9.2"
+                              - generic [ref=e1280]:
+                                - generic [ref=e1281]: Wonderful
+                                - generic [ref=e1282]: 423 reviews
+                          - generic [ref=e1285]:
+                            - generic [ref=e1286]: Starting from
+                            - generic [ref=e1288]: ₹ 20,364
+                            - generic [ref=e1289]: Price ₹ 20,364
+                      - button [ref=e1295] [cursor=pointer]:
+                        - img [ref=e1298]
+                  - group [ref=e1300]:
+                    - generic [ref=e1301]:
+                      - link [ref=e1302] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/the-oberoi-amarvilas-agra.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1307]:
+                          - generic [ref=e1308]:
+                            - generic [ref=e1309]:
+                              - generic [ref=e1310]: Hotel
+                              - img [ref=e1312]:
+                                - generic [ref=e1313]:
+                                  - img [ref=e1315]
+                                  - img [ref=e1318]
+                                - generic [ref=e1320]:
+                                  - img [ref=e1322]
+                                  - img [ref=e1325]
+                                - generic [ref=e1327]:
+                                  - img [ref=e1329]
+                                  - img [ref=e1332]
+                                - generic [ref=e1334]:
+                                  - img [ref=e1336]
+                                  - img [ref=e1339]
+                                - generic [ref=e1341]:
+                                  - img [ref=e1343]
+                                  - img [ref=e1346]
+                              - button [ref=e1349]:
+                                - img [ref=e1350]:
+                                  - img [ref=e1351]
+                              - img [ref=e1353]:
+                                - img [ref=e1354]
+                            - generic [ref=e1359]:
+                              - heading [level=3] [ref=e1360]: The Oberoi Amarvilas Agra
+                              - generic [ref=e1362]: Agra, India
+                            - generic [ref=e1364]:
+                              - generic [ref=e1365]: "9.7"
+                              - generic [ref=e1366]: "9.7"
+                              - generic [ref=e1367]:
+                                - generic [ref=e1368]: Exceptional
+                                - generic [ref=e1369]: 802 reviews
+                          - generic [ref=e1372]:
+                            - generic [ref=e1373]: Starting from
+                            - generic [ref=e1375]: ₹ 38,000
+                            - generic [ref=e1376]: Price ₹ 38,000
+                      - button [ref=e1382] [cursor=pointer]:
+                        - img [ref=e1385]
+                  - group [ref=e1387]:
+                    - generic [ref=e1388]:
+                      - link [ref=e1389] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/taj-lake-palace.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1394]:
+                          - generic [ref=e1395]:
+                            - generic [ref=e1396]:
+                              - generic [ref=e1397]: Resort
+                              - img [ref=e1399]:
+                                - generic [ref=e1400]:
+                                  - img [ref=e1402]
+                                  - img [ref=e1405]
+                                - generic [ref=e1407]:
+                                  - img [ref=e1409]
+                                  - img [ref=e1412]
+                                - generic [ref=e1414]:
+                                  - img [ref=e1416]
+                                  - img [ref=e1419]
+                                - generic [ref=e1421]:
+                                  - img [ref=e1423]
+                                  - img [ref=e1426]
+                                - generic [ref=e1428]:
+                                  - img [ref=e1430]
+                                  - img [ref=e1433]
+                              - button [ref=e1436]:
+                                - img [ref=e1437]:
+                                  - img [ref=e1438]
+                            - generic [ref=e1440]:
+                              - heading [level=3] [ref=e1441]: Taj Lake Palace Udaipur
+                              - generic [ref=e1443]: Udaipur, India
+                            - generic [ref=e1445]:
+                              - generic [ref=e1446]: "9.5"
+                              - generic [ref=e1447]: "9.5"
+                              - generic [ref=e1448]:
+                                - generic [ref=e1449]: Exceptional
+                                - generic [ref=e1450]: 286 reviews
+                          - generic [ref=e1453]:
+                            - generic [ref=e1454]: Starting from
+                            - generic [ref=e1456]: ₹ 38,800
+                            - generic [ref=e1457]: Price ₹ 38,800
+                      - button [ref=e1463] [cursor=pointer]:
+                        - img [ref=e1466]
+                  - group [ref=e1468]:
+                    - generic [ref=e1469]:
+                      - link [ref=e1470] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/the-grand-dragon-ladakh.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1475]:
+                          - generic [ref=e1476]:
+                            - generic [ref=e1477]:
+                              - generic [ref=e1478]: Hotel
+                              - img [ref=e1480]:
+                                - generic [ref=e1481]:
+                                  - img [ref=e1483]
+                                  - img [ref=e1486]
+                                - generic [ref=e1488]:
+                                  - img [ref=e1490]
+                                  - img [ref=e1493]
+                                - generic [ref=e1495]:
+                                  - img [ref=e1497]
+                                  - img [ref=e1500]
+                                - generic [ref=e1502]:
+                                  - img [ref=e1504]
+                                  - img [ref=e1507]
+                                - generic [ref=e1509]:
+                                  - img [ref=e1511]
+                                  - img [ref=e1514]
+                              - button [ref=e1517]:
+                                - img [ref=e1518]:
+                                  - img [ref=e1519]
+                            - generic [ref=e1521]:
+                              - heading [level=3] [ref=e1522]: The Grand Dragon Ladakh
+                              - generic [ref=e1524]: Leh, India
+                            - generic [ref=e1526]:
+                              - generic [ref=e1527]: "9.3"
+                              - generic [ref=e1528]: "9.3"
+                              - generic [ref=e1529]:
+                                - generic [ref=e1530]: Wonderful
+                                - generic [ref=e1531]: 185 reviews
+                          - generic [ref=e1534]:
+                            - generic [ref=e1535]: Starting from
+                            - generic [ref=e1536]:
+                              - generic [ref=e1537]: ₹ 24,143
+                              - generic [ref=e1538]: ₹ 18,348
+                            - generic [ref=e1539]: Original price ₹ 24,143. Current price ₹ 18,348.
+                      - button [ref=e1545] [cursor=pointer]:
+                        - img [ref=e1548]
+                  - group [ref=e1550]:
+                    - generic [ref=e1551]:
+                      - link [ref=e1552] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/the-leela-kovalam-beach.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1557]:
+                          - generic [ref=e1558]:
+                            - generic [ref=e1559]:
+                              - generic [ref=e1560]: Resort
+                              - img [ref=e1562]:
+                                - generic [ref=e1563]:
+                                  - img [ref=e1565]
+                                  - img [ref=e1568]
+                                - generic [ref=e1570]:
+                                  - img [ref=e1572]
+                                  - img [ref=e1575]
+                                - generic [ref=e1577]:
+                                  - img [ref=e1579]
+                                  - img [ref=e1582]
+                                - generic [ref=e1584]:
+                                  - img [ref=e1586]
+                                  - img [ref=e1589]
+                                - generic [ref=e1591]:
+                                  - img [ref=e1593]
+                                  - img [ref=e1596]
+                              - img [ref=e1598]:
+                                - img [ref=e1599]
+                            - generic [ref=e1604]:
+                              - heading [level=3] [ref=e1605]: The Leela Kovalam, A Raviz Hotel
+                              - generic [ref=e1607]: Kovalam, India
+                            - generic [ref=e1609]:
+                              - generic [ref=e1610]: "8.8"
+                              - generic [ref=e1611]: "8.8"
+                              - generic [ref=e1612]:
+                                - generic [ref=e1613]: Excellent
+                                - generic [ref=e1614]: 781 reviews
+                          - generic [ref=e1617]:
+                            - generic [ref=e1618]: Starting from
+                            - generic [ref=e1620]: ₹ 15,500
+                            - generic [ref=e1621]: Price ₹ 15,500
+                      - button [ref=e1627] [cursor=pointer]:
+                        - img [ref=e1630]
+                  - group [ref=e1632]:
+                    - generic [ref=e1633]:
+                      - link [ref=e1634] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/leela-palace-chennai.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1639]:
+                          - generic [ref=e1640]:
+                            - generic [ref=e1641]:
+                              - generic [ref=e1642]: Hotel
+                              - img [ref=e1644]:
+                                - generic [ref=e1645]:
+                                  - img [ref=e1647]
+                                  - img [ref=e1650]
+                                - generic [ref=e1652]:
+                                  - img [ref=e1654]
+                                  - img [ref=e1657]
+                                - generic [ref=e1659]:
+                                  - img [ref=e1661]
+                                  - img [ref=e1664]
+                                - generic [ref=e1666]:
+                                  - img [ref=e1668]
+                                  - img [ref=e1671]
+                                - generic [ref=e1673]:
+                                  - img [ref=e1675]
+                                  - img [ref=e1678]
+                              - button [ref=e1681]:
+                                - img [ref=e1682]:
+                                  - img [ref=e1683]
+                              - img [ref=e1685]:
+                                - img [ref=e1686]
+                            - generic [ref=e1691]:
+                              - heading [level=3] [ref=e1692]: The Leela Palace Chennai
+                              - generic [ref=e1694]: Chennai, India
+                            - generic [ref=e1696]:
+                              - generic [ref=e1697]: "9.2"
+                              - generic [ref=e1698]: "9.2"
+                              - generic [ref=e1699]:
+                                - generic [ref=e1700]: Wonderful
+                                - generic [ref=e1701]: 2,217 reviews
+                          - generic [ref=e1704]:
+                            - generic [ref=e1705]: Starting from
+                            - generic [ref=e1706]:
+                              - generic [ref=e1707]: ₹ 33,000
+                              - generic [ref=e1708]: ₹ 28,050
+                            - generic [ref=e1709]: Original price ₹ 33,000. Current price ₹ 28,050.
+                      - button [ref=e1715] [cursor=pointer]:
+                        - img [ref=e1718]
+                  - group [ref=e1720]:
+                    - generic [ref=e1721]:
+                      - link [ref=e1722] [cursor=pointer]:
+                        - /url: https://www.booking.com/hotel/in/heritage-madurai.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ucfs=1&arphpl=1
+                        - generic [ref=e1727]:
+                          - generic [ref=e1728]:
+                            - generic [ref=e1729]:
+                              - generic [ref=e1730]: Resort
+                              - img [ref=e1732]:
+                                - generic [ref=e1733]:
+                                  - img [ref=e1735]
+                                  - img [ref=e1738]
+                                - generic [ref=e1740]:
+                                  - img [ref=e1742]
+                                  - img [ref=e1745]
+                                - generic [ref=e1747]:
+                                  - img [ref=e1749]
+                                  - img [ref=e1752]
+                                - generic [ref=e1754]:
+                                  - img [ref=e1756]
+                                  - img [ref=e1759]
+                                - generic [ref=e1761]:
+                                  - img [ref=e1763]
+                                  - img [ref=e1766]
+                              - button [ref=e1769]:
+                                - img [ref=e1770]:
+                                  - img [ref=e1771]
+                            - generic [ref=e1773]:
+                              - heading [level=3] [ref=e1774]: Heritage Madurai
+                              - generic [ref=e1776]: Madurai, India
+                            - generic [ref=e1778]:
+                              - generic [ref=e1779]: "8.9"
+                              - generic [ref=e1780]: "8.9"
+                              - generic [ref=e1781]:
+                                - generic [ref=e1782]: Excellent
+                                - generic [ref=e1783]: 1,217 reviews
+                          - generic [ref=e1786]:
+                            - generic [ref=e1787]: Starting from
+                            - generic [ref=e1788]:
+                              - generic [ref=e1789]: ₹ 9,519
+                              - generic [ref=e1790]: ₹ 8,567
+                            - generic [ref=e1791]: Original price ₹ 9,519. Current price ₹ 8,567.
+                      - button [ref=e1797] [cursor=pointer]:
+                        - img [ref=e1800]
+                - button [ref=e1802] [cursor=pointer]:
+                  - img [ref=e1805]
+            - generic [ref=e1809]:
+              - heading [level=2] [ref=e1812]: Trending destinations
+              - link [ref=e1813] [cursor=pointer]:
+                - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-73635&dest_type=city&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                - generic [ref=e1816]: Singapore
+              - link [ref=e1818] [cursor=pointer]:
+                - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2103041&dest_type=city&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                - generic [ref=e1821]: Chennai
+              - generic [ref=e1823]:
+                - link [ref=e1824] [cursor=pointer]:
+                  - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2090174&dest_type=city&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                  - generic [ref=e1827]: Bangalore
+                - link [ref=e1829] [cursor=pointer]:
+                  - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-2113256&dest_type=city&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                  - generic [ref=e1832]: Tirupati
+                - link [ref=e1834] [cursor=pointer]:
+                  - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=-1456928&dest_type=city&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                  - generic [ref=e1837]: Paris
+            - generic [ref=e1843]:
+              - generic [ref=e1847]:
+                - heading [level=2] [ref=e1848]: Explore India
+                - generic [ref=e1849]: These popular destinations have a lot to offer
+              - generic [ref=e1850]:
+                - region [ref=e1851]:
+                  - group [ref=e1852]:
+                    - link [ref=e1853] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2103041&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1857]:
+                        - heading [level=3] [ref=e1858]: Chennai
+                        - generic [ref=e1859]: 1,437 properties
+                  - group [ref=e1860]:
+                    - link [ref=e1861] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2090174&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1865]:
+                        - heading [level=3] [ref=e1866]: Bangalore
+                        - generic [ref=e1867]: 3,401 properties
+                  - group [ref=e1868]:
+                    - link [ref=e1869] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2113256&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1873]:
+                        - heading [level=3] [ref=e1874]: Tirupati
+                        - generic [ref=e1875]: 431 properties
+                  - group [ref=e1876]:
+                    - link [ref=e1877] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2097701&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1881]:
+                        - heading [level=3] [ref=e1882]: Hyderabad
+                        - generic [ref=e1883]: 2,087 properties
+                  - group [ref=e1884]:
+                    - link [ref=e1885] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2113289&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1889]:
+                        - heading [level=3] [ref=e1890]: Tiruvannāmalai
+                        - generic [ref=e1891]: 610 properties
+                  - group [ref=e1892]:
+                    - link [ref=e1893] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2092511&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1897]:
+                        - heading [level=3] [ref=e1898]: Kolkata
+                        - generic [ref=e1899]: 949 properties
+                  - group [ref=e1900]:
+                    - link [ref=e1901] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2089412&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1905]:
+                        - heading [level=3] [ref=e1906]: Ayodhya
+                        - generic [ref=e1907]: 1,022 properties
+                  - group [ref=e1908]:
+                    - link [ref=e1909] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2092174&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1913]:
+                        - heading [level=3] [ref=e1914]: Mumbai
+                        - generic [ref=e1915]: 1,847 properties
+                  - group [ref=e1916]:
+                    - link [ref=e1917] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2108407&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1921]:
+                        - heading [level=3] [ref=e1922]: Puri
+                        - generic [ref=e1923]: 182 properties
+                  - group [ref=e1924]:
+                    - link [ref=e1925] [cursor=pointer]:
+                      - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-06&dest_id=-2114520&dest_type=city&group_adults=null&req_adults=null&no_rooms=null&group_children=null&req_children=null
+                      - generic [ref=e1929]:
+                        - heading [level=3] [ref=e1930]: Visakhapatnam
+                        - generic [ref=e1931]: 344 properties
+                - button [ref=e1932] [cursor=pointer]:
+                  - img [ref=e1935]
+            - generic [ref=e1940]:
+              - generic [ref=e1944]:
+                - heading [level=2] [ref=e1945]: Deals for the weekend
+                - generic [ref=e1946]: Save on stays for June 5 - June 7
+              - generic [ref=e1947]:
+                - region [ref=e1948]:
+                  - group [ref=e1949]:
+                    - generic [ref=e1950]:
+                      - link [ref=e1951] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=1433605&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e1956]:
+                          - generic [ref=e1957]:
+                            - img [ref=e1959]:
+                              - img [ref=e1960]
+                            - generic [ref=e1965]:
+                              - heading [level=3] [ref=e1966]: Heritage Resort Hampi
+                              - generic [ref=e1968]: Hampi, India
+                            - generic [ref=e1970]:
+                              - generic [ref=e1971]: "7.9"
+                              - generic [ref=e1972]: "7.9"
+                              - generic [ref=e1973]: Good
+                              - generic [ref=e1974]:
+                                - generic [ref=e1975]: Good
+                                - generic [ref=e1976]: 339 reviews
+                          - generic [ref=e1979]:
+                            - generic [ref=e1980]: 2 nights
+                            - generic [ref=e1981]:
+                              - generic [ref=e1982]: ₹ 29,918
+                              - generic [ref=e1983]: ₹ 25,580
+                            - generic [ref=e1984]: Original price ₹ 29,918. Current price ₹ 25,580.
+                      - button [ref=e1990] [cursor=pointer]:
+                        - img [ref=e1993]
+                  - group [ref=e1995]:
+                    - generic [ref=e1996]:
+                      - link [ref=e1997] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=5493420&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2002]:
+                          - generic [ref=e2003]:
+                            - img [ref=e2005]:
+                              - img [ref=e2006]
+                            - generic [ref=e2011]:
+                              - heading [level=3] [ref=e2012]: Hotel Sri Ram Grand
+                              - generic [ref=e2014]: Vijayawāda, India
+                            - generic [ref=e2016]:
+                              - generic [ref=e2017]: "8"
+                              - generic [ref=e2018]: "8"
+                              - generic [ref=e2019]: Very Good
+                              - generic [ref=e2020]:
+                                - generic [ref=e2021]: Very Good
+                                - generic [ref=e2022]: 213 reviews
+                            - generic [ref=e2025]: Getaway Deal
+                          - generic [ref=e2028]:
+                            - generic [ref=e2029]: 2 nights
+                            - generic [ref=e2030]:
+                              - generic [ref=e2031]: ₹ 8,050
+                              - generic [ref=e2032]: ₹ 4,927
+                            - generic [ref=e2033]: Original price ₹ 8,050. Current price ₹ 4,927.
+                      - button [ref=e2039] [cursor=pointer]:
+                        - img [ref=e2042]
+                  - group [ref=e2044]:
+                    - generic [ref=e2045]:
+                      - link [ref=e2046] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=15345228&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2051]:
+                          - generic [ref=e2052]:
+                            - img [ref=e2054]:
+                              - img [ref=e2055]
+                            - generic [ref=e2060]:
+                              - heading [level=3] [ref=e2061]: Hotel Sona Dx Newly Built Near Connaught place & City Centre
+                              - generic [ref=e2063]: Jāmb, India
+                            - generic [ref=e2065]:
+                              - generic [ref=e2066]: "9.3"
+                              - generic [ref=e2067]: "9.3"
+                              - generic [ref=e2068]: Wonderful
+                              - generic [ref=e2069]:
+                                - generic [ref=e2070]: Wonderful
+                                - generic [ref=e2071]: 18 reviews
+                            - generic [ref=e2074]: Getaway Deal
+                          - generic [ref=e2077]:
+                            - generic [ref=e2078]: 2 nights
+                            - generic [ref=e2079]:
+                              - generic [ref=e2080]: ₹ 4,800
+                              - generic [ref=e2081]: ₹ 2,640
+                            - generic [ref=e2082]: Original price ₹ 4,800. Current price ₹ 2,640.
+                      - button [ref=e2088] [cursor=pointer]:
+                        - img [ref=e2091]
+                  - group [ref=e2093]:
+                    - generic [ref=e2094]:
+                      - link [ref=e2095] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=2516899&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2100]:
+                          - generic [ref=e2101]:
+                            - generic [ref=e2102]:
+                              - heading [level=3] [ref=e2103]: Ananya Comfortss
+                              - generic [ref=e2105]: Hospet, India
+                            - generic [ref=e2107]:
+                              - generic [ref=e2108]: "6.5"
+                              - generic [ref=e2109]: "6.5"
+                              - generic [ref=e2110]: Review score
+                              - generic [ref=e2111]:
+                                - generic [ref=e2112]: Review score
+                                - generic [ref=e2113]: 51 reviews
+                          - generic [ref=e2116]:
+                            - generic [ref=e2117]: 2 nights
+                            - generic [ref=e2118]:
+                              - generic [ref=e2119]: ₹ 12,796
+                              - generic [ref=e2120]: ₹ 8,957
+                            - generic [ref=e2121]: Original price ₹ 12,796. Current price ₹ 8,957.
+                      - button [ref=e2127] [cursor=pointer]:
+                        - img [ref=e2130]
+                  - group [ref=e2132]:
+                    - generic [ref=e2133]:
+                      - link [ref=e2134] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=8796513&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2139]:
+                          - generic [ref=e2140]:
+                            - img [ref=e2142]:
+                              - img [ref=e2143]
+                            - generic [ref=e2148]:
+                              - heading [level=3] [ref=e2149]: Eden Park Boutique Hotel
+                              - generic [ref=e2151]: Vijayawāda, India
+                            - generic [ref=e2153]:
+                              - generic [ref=e2154]: "7.4"
+                              - generic [ref=e2155]: "7.4"
+                              - generic [ref=e2156]: Good
+                              - generic [ref=e2157]:
+                                - generic [ref=e2158]: Good
+                                - generic [ref=e2159]: 195 reviews
+                            - generic [ref=e2162]: Getaway Deal
+                          - generic [ref=e2165]:
+                            - generic [ref=e2166]: 2 nights
+                            - generic [ref=e2167]:
+                              - generic [ref=e2168]: ₹ 9,286
+                              - generic [ref=e2169]: ₹ 5,432
+                            - generic [ref=e2170]: Original price ₹ 9,286. Current price ₹ 5,432.
+                      - button [ref=e2176] [cursor=pointer]:
+                        - img [ref=e2179]
+                  - group [ref=e2181]:
+                    - generic [ref=e2182]:
+                      - link [ref=e2183] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=15373235&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2188]:
+                          - generic [ref=e2189]:
+                            - img [ref=e2191]:
+                              - img [ref=e2192]
+                            - generic [ref=e2197]:
+                              - heading [level=3] [ref=e2198]: Hotel Grand C & G at Central Delhi New Delhi
+                              - generic [ref=e2200]: Jāmb, India
+                            - generic [ref=e2202]:
+                              - generic [ref=e2203]: "7.4"
+                              - generic [ref=e2204]: "7.4"
+                              - generic [ref=e2205]: Good
+                              - generic [ref=e2206]:
+                                - generic [ref=e2207]: Good
+                                - generic [ref=e2208]: 143 reviews
+                            - generic [ref=e2211]: Getaway Deal
+                          - generic [ref=e2214]:
+                            - generic [ref=e2215]: 2 nights
+                            - generic [ref=e2216]:
+                              - generic [ref=e2217]: ₹ 8,098
+                              - generic [ref=e2218]: ₹ 3,239
+                            - generic [ref=e2219]: Original price ₹ 8,098. Current price ₹ 3,239.
+                      - button [ref=e2225] [cursor=pointer]:
+                        - img [ref=e2228]
+                  - group [ref=e2230]:
+                    - generic [ref=e2231]:
+                      - link [ref=e2232] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=13069300&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2237]:
+                          - generic [ref=e2238]:
+                            - img [ref=e2240]:
+                              - img [ref=e2241]
+                            - generic [ref=e2246]:
+                              - heading [level=3] [ref=e2247]: Ananya Dorms
+                              - generic [ref=e2249]: Hospet, India
+                            - generic [ref=e2251]:
+                              - generic [ref=e2252]: "7.7"
+                              - generic [ref=e2253]: "7.7"
+                              - generic [ref=e2254]: Good
+                              - generic [ref=e2255]:
+                                - generic [ref=e2256]: Good
+                                - generic [ref=e2257]: 21 reviews
+                            - generic [ref=e2260]: Getaway Deal
+                          - generic [ref=e2263]:
+                            - generic [ref=e2264]: 2 nights
+                            - generic [ref=e2265]:
+                              - generic [ref=e2266]: ₹ 6,020
+                              - generic [ref=e2267]: ₹ 3,552
+                            - generic [ref=e2268]: Original price ₹ 6,020. Current price ₹ 3,552.
+                      - button [ref=e2274] [cursor=pointer]:
+                        - img [ref=e2277]
+                  - group [ref=e2279]:
+                    - generic [ref=e2280]:
+                      - link [ref=e2281] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=2525778&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2286]:
+                          - generic [ref=e2287]:
+                            - generic [ref=e2288]:
+                              - heading [level=3] [ref=e2289]: FabHotel Rr Grand - Next To Trendset Mall
+                              - generic [ref=e2291]: Vijayawāda, India
+                            - generic [ref=e2293]:
+                              - generic [ref=e2294]: "7.1"
+                              - generic [ref=e2295]: "7.1"
+                              - generic [ref=e2296]: Good
+                              - generic [ref=e2297]:
+                                - generic [ref=e2298]: Good
+                                - generic [ref=e2299]: 81 reviews
+                            - generic [ref=e2302]: Getaway Deal
+                          - generic [ref=e2305]:
+                            - generic [ref=e2306]: 2 nights
+                            - generic [ref=e2307]:
+                              - generic [ref=e2308]: ₹ 11,979
+                              - generic [ref=e2309]: ₹ 5,067
+                            - generic [ref=e2310]: Original price ₹ 11,979. Current price ₹ 5,067.
+                      - button [ref=e2316] [cursor=pointer]:
+                        - img [ref=e2319]
+                  - group [ref=e2321]:
+                    - generic [ref=e2322]:
+                      - link [ref=e2323] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=16109068&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2328]:
+                          - generic [ref=e2329]:
+                            - img [ref=e2331]:
+                              - img [ref=e2332]
+                            - generic [ref=e2337]:
+                              - heading [level=3] [ref=e2338]: Hotel Shree Guru By AST Grand Hotel & Suites
+                              - generic [ref=e2340]: Jāmb, India
+                            - generic [ref=e2342]:
+                              - generic [ref=e2343]: "8.8"
+                              - generic [ref=e2344]: "8.8"
+                              - generic [ref=e2345]: Excellent
+                              - generic [ref=e2346]:
+                                - generic [ref=e2347]: Excellent
+                                - generic [ref=e2348]: 37 reviews
+                          - generic [ref=e2351]:
+                            - generic [ref=e2352]: 2 nights
+                            - generic [ref=e2353]:
+                              - generic [ref=e2354]: ₹ 3,325
+                              - generic [ref=e2355]: ₹ 2,161
+                            - generic [ref=e2356]: Original price ₹ 3,325. Current price ₹ 2,161.
+                      - button [ref=e2362] [cursor=pointer]:
+                        - img [ref=e2365]
+                  - group [ref=e2367]:
+                    - generic [ref=e2368]:
+                      - link [ref=e2369] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=13343006&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2374]:
+                          - generic [ref=e2375]:
+                            - img [ref=e2377]:
+                              - img [ref=e2378]
+                            - generic [ref=e2383]:
+                              - heading [level=3] [ref=e2384]: FabHotel Siddarth Prime
+                              - generic [ref=e2386]: Vijayawāda, India
+                            - generic [ref=e2388]:
+                              - generic [ref=e2389]: "7.8"
+                              - generic [ref=e2390]: "7.8"
+                              - generic [ref=e2391]: Good
+                              - generic [ref=e2392]:
+                                - generic [ref=e2393]: Good
+                                - generic [ref=e2394]: 33 reviews
+                            - generic [ref=e2397]: Getaway Deal
+                          - generic [ref=e2400]:
+                            - generic [ref=e2401]: 2 nights
+                            - generic [ref=e2402]:
+                              - generic [ref=e2403]: ₹ 12,744
+                              - generic [ref=e2404]: ₹ 5,964
+                            - generic [ref=e2405]: Original price ₹ 12,744. Current price ₹ 5,964.
+                      - button [ref=e2411] [cursor=pointer]:
+                        - img [ref=e2414]
+                  - group [ref=e2416]:
+                    - generic [ref=e2417]:
+                      - link [ref=e2418] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=15461220&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2423]:
+                          - generic [ref=e2424]:
+                            - img [ref=e2426]:
+                              - img [ref=e2427]
+                            - generic [ref=e2432]:
+                              - heading [level=3] [ref=e2433]: Hotel Royal Plaza At IGI Airport
+                              - generic [ref=e2435]: Jāmb, India
+                            - generic [ref=e2437]:
+                              - generic [ref=e2438]: "9.2"
+                              - generic [ref=e2439]: "9.2"
+                              - generic [ref=e2440]: Wonderful
+                              - generic [ref=e2441]:
+                                - generic [ref=e2442]: Wonderful
+                                - generic [ref=e2443]: 28 reviews
+                          - generic [ref=e2446]:
+                            - generic [ref=e2447]: 2 nights
+                            - generic [ref=e2448]:
+                              - generic [ref=e2449]: ₹ 3,743
+                              - generic [ref=e2450]: ₹ 2,620
+                            - generic [ref=e2451]: Original price ₹ 3,743. Current price ₹ 2,620.
+                      - button [ref=e2457] [cursor=pointer]:
+                        - img [ref=e2460]
+                  - group [ref=e2462]:
+                    - generic [ref=e2463]:
+                      - link [ref=e2464] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&checkin=2026-06-05&checkout=2026-06-07&dest_id=14738936&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0
+                        - generic [ref=e2469]:
+                          - generic [ref=e2470]:
+                            - generic [ref=e2471]:
+                              - heading [level=3] [ref=e2472]: Treebo SS Residency Gandhi Nagar
+                              - generic [ref=e2474]: Vijayawāda, India
+                            - generic [ref=e2476]:
+                              - generic [ref=e2477]: "7.2"
+                              - generic [ref=e2478]: "7.2"
+                              - generic [ref=e2479]: Good
+                              - generic [ref=e2480]:
+                                - generic [ref=e2481]: Good
+                                - generic [ref=e2482]: 45 reviews
+                            - generic [ref=e2485]: Getaway Deal
+                          - generic [ref=e2488]:
+                            - generic [ref=e2489]: 2 nights
+                            - generic [ref=e2490]:
+                              - generic [ref=e2491]: ₹ 14,604
+                              - generic [ref=e2492]: ₹ 5,915
+                            - generic [ref=e2493]: Original price ₹ 14,604. Current price ₹ 5,915.
+                      - button [ref=e2499] [cursor=pointer]:
+                        - img [ref=e2502]
+                - button [ref=e2504] [cursor=pointer]:
+                  - img [ref=e2507]
+            - generic [ref=e2513]:
+              - generic [ref=e2515]:
+                - heading [level=2] [ref=e2518]: Homes guests love
+                - link [ref=e2521] [cursor=pointer]:
+                  - /url: https://www.booking.com/booking-home/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                  - generic [ref=e2522]: Discover homes
+              - generic [ref=e2523]:
+                - region [ref=e2524]:
+                  - group [ref=e2525]:
+                    - generic [ref=e2526]:
+                      - link [ref=e2527] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=260295&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=260295
+                        - generic [ref=e2532]:
+                          - generic [ref=e2533]:
+                            - generic [ref=e2534]:
+                              - heading [level=3] [ref=e2535]: Aparthotel Stare Miasto
+                              - generic [ref=e2537]: Old Town, Poland, Krakow
+                            - generic [ref=e2539]:
+                              - generic [ref=e2540]: "8.8"
+                              - generic [ref=e2541]: "8.8"
+                              - generic [ref=e2542]: Excellent
+                              - generic [ref=e2543]:
+                                - generic [ref=e2544]: Excellent
+                                - generic [ref=e2545]: 3,146 reviews
+                          - generic [ref=e2548]:
+                            - generic [ref=e2549]: Starting from
+                            - generic [ref=e2551]: ₹ 17,240
+                            - generic [ref=e2552]: Price ₹ 17,240
+                      - button [ref=e2558] [cursor=pointer]:
+                        - img [ref=e2561]
+                  - group [ref=e2563]:
+                    - generic [ref=e2564]:
+                      - link [ref=e2565] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=1754883&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=1754883
+                        - generic [ref=e2570]:
+                          - generic [ref=e2571]:
+                            - generic [ref=e2572]:
+                              - heading [level=3] [ref=e2573]: NĒRO Boutique Hotel
+                              - generic [ref=e2575]: Greece, Imerovigli
+                            - generic [ref=e2577]:
+                              - generic [ref=e2578]: "9.7"
+                              - generic [ref=e2579]: "9.7"
+                              - generic [ref=e2580]: Exceptional
+                              - generic [ref=e2581]:
+                                - generic [ref=e2582]: Exceptional
+                                - generic [ref=e2583]: 95 reviews
+                          - generic [ref=e2586]:
+                            - generic [ref=e2587]: Starting from
+                            - generic [ref=e2589]: ₹ 43,386
+                            - generic [ref=e2590]: Price ₹ 43,386
+                      - button [ref=e2596] [cursor=pointer]:
+                        - img [ref=e2599]
+                  - group [ref=e2601]:
+                    - generic [ref=e2602]:
+                      - link [ref=e2603] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=1920592&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=1920592
+                        - generic [ref=e2608]:
+                          - generic [ref=e2609]:
+                            - generic [ref=e2610]:
+                              - heading [level=3] [ref=e2611]: Leman Locke
+                              - generic [ref=e2613]: Tower Hamlets, United Kingdom, London
+                            - generic [ref=e2615]:
+                              - generic [ref=e2616]: "8.3"
+                              - generic [ref=e2617]: "8.3"
+                              - generic [ref=e2618]: Very Good
+                              - generic [ref=e2619]:
+                                - generic [ref=e2620]: Very Good
+                                - generic [ref=e2621]: 959 reviews
+                          - generic [ref=e2624]:
+                            - generic [ref=e2625]: Starting from
+                            - generic [ref=e2627]: ₹ 18,507
+                            - generic [ref=e2628]: Price ₹ 18,507
+                      - button [ref=e2634] [cursor=pointer]:
+                        - img [ref=e2637]
+                  - group [ref=e2639]:
+                    - generic [ref=e2640]:
+                      - link [ref=e2641] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=2132601&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=2132601
+                        - generic [ref=e2646]:
+                          - generic [ref=e2647]:
+                            - generic [ref=e2648]:
+                              - heading [level=3] [ref=e2649]: Numa Florence Vita
+                              - generic [ref=e2651]: Santa Maria Novella, Italy, Florence
+                            - generic [ref=e2653]:
+                              - generic [ref=e2654]: "8.9"
+                              - generic [ref=e2655]: "8.9"
+                              - generic [ref=e2656]: Excellent
+                              - generic [ref=e2657]:
+                                - generic [ref=e2658]: Excellent
+                                - generic [ref=e2659]: 1,016 reviews
+                          - generic [ref=e2662]:
+                            - generic [ref=e2663]: Starting from
+                            - generic [ref=e2665]: ₹ 49,772
+                            - generic [ref=e2666]: Price ₹ 49,772
+                      - button [ref=e2672] [cursor=pointer]:
+                        - img [ref=e2675]
+                  - group [ref=e2677]:
+                    - generic [ref=e2678]:
+                      - link [ref=e2679] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=913677&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=913677
+                        - generic [ref=e2684]:
+                          - generic [ref=e2685]:
+                            - generic [ref=e2686]:
+                              - heading [level=3] [ref=e2687]: New Sugar Loft Apartments
+                              - generic [ref=e2689]: Santa Teresa, Brazil, Rio de Janeiro
+                            - generic [ref=e2691]:
+                              - generic [ref=e2692]: "7.7"
+                              - generic [ref=e2693]: "7.7"
+                              - generic [ref=e2694]: Good
+                              - generic [ref=e2695]:
+                                - generic [ref=e2696]: Good
+                                - generic [ref=e2697]: 818 reviews
+                          - generic [ref=e2700]:
+                            - generic [ref=e2701]: Starting from
+                            - generic [ref=e2703]: ₹ 2,720
+                            - generic [ref=e2704]: Price ₹ 2,720
+                      - button [ref=e2710] [cursor=pointer]:
+                        - img [ref=e2713]
+                  - group [ref=e2715]:
+                    - generic [ref=e2716]:
+                      - link [ref=e2717] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=2501903&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=2501903
+                        - generic [ref=e2722]:
+                          - generic [ref=e2723]:
+                            - generic [ref=e2724]:
+                              - heading [level=3] [ref=e2725]: P&J Luxury Apartments
+                              - generic [ref=e2727]: Old Town, Poland, Krakow
+                            - generic [ref=e2729]:
+                              - generic [ref=e2730]: "8.2"
+                              - generic [ref=e2731]: "8.2"
+                              - generic [ref=e2732]: Very Good
+                              - generic [ref=e2733]:
+                                - generic [ref=e2734]: Very Good
+                                - generic [ref=e2735]: 692 reviews
+                          - generic [ref=e2738]:
+                            - generic [ref=e2739]: Starting from
+                            - generic [ref=e2741]: ₹ 11,973
+                            - generic [ref=e2742]: Price ₹ 11,973
+                      - button [ref=e2748] [cursor=pointer]:
+                        - img [ref=e2751]
+                  - group [ref=e2753]:
+                    - generic [ref=e2754]:
+                      - link [ref=e2755] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=2182677&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=2182677
+                        - generic [ref=e2760]:
+                          - generic [ref=e2761]:
+                            - generic [ref=e2762]:
+                              - heading [level=3] [ref=e2763]: Oriente Palace Apartments
+                              - generic [ref=e2765]: Madrid City Center, Spain, Madrid
+                            - generic [ref=e2767]:
+                              - generic [ref=e2768]: "8.9"
+                              - generic [ref=e2769]: "8.9"
+                              - generic [ref=e2770]: Excellent
+                              - generic [ref=e2771]:
+                                - generic [ref=e2772]: Excellent
+                                - generic [ref=e2773]: 3,630 reviews
+                          - generic [ref=e2776]:
+                            - generic [ref=e2777]: Starting from
+                            - generic [ref=e2779]: ₹ 17,266
+                            - generic [ref=e2780]: Price ₹ 17,266
+                      - button [ref=e2786] [cursor=pointer]:
+                        - img [ref=e2789]
+                  - group [ref=e2791]:
+                    - generic [ref=e2792]:
+                      - link [ref=e2793] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=1129506&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=1129506
+                        - generic [ref=e2798]:
+                          - generic [ref=e2799]:
+                            - generic [ref=e2800]:
+                              - heading [level=3] [ref=e2801]: The Apartments by The Sloane Club
+                              - generic [ref=e2803]: Kensington and Chelsea, United Kingdom, London
+                            - generic [ref=e2805]:
+                              - generic [ref=e2806]: "9.0"
+                              - generic [ref=e2807]: "9.0"
+                              - generic [ref=e2808]: Wonderful
+                              - generic [ref=e2809]:
+                                - generic [ref=e2810]: Wonderful
+                                - generic [ref=e2811]: 260 reviews
+                          - generic [ref=e2814]:
+                            - generic [ref=e2815]: Starting from
+                            - generic [ref=e2817]: ₹ 49,223
+                            - generic [ref=e2818]: Price ₹ 49,223
+                      - button [ref=e2824] [cursor=pointer]:
+                        - img [ref=e2827]
+                  - group [ref=e2829]:
+                    - generic [ref=e2830]:
+                      - link [ref=e2831] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=785838&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=785838
+                        - generic [ref=e2836]:
+                          - generic [ref=e2837]:
+                            - generic [ref=e2838]:
+                              - heading [level=3] [ref=e2839]: Cheval Three Quays at The Tower of London
+                              - generic [ref=e2841]: City of London, United Kingdom, London
+                            - generic [ref=e2843]:
+                              - generic [ref=e2844]: "9.5"
+                              - generic [ref=e2845]: "9.5"
+                              - generic [ref=e2846]: Exceptional
+                              - generic [ref=e2847]:
+                                - generic [ref=e2848]: Exceptional
+                                - generic [ref=e2849]: 837 reviews
+                          - generic [ref=e2852]:
+                            - generic [ref=e2853]: Starting from
+                            - generic [ref=e2855]: ₹ 48,118
+                            - generic [ref=e2856]: Price ₹ 48,118
+                      - button [ref=e2862] [cursor=pointer]:
+                        - img [ref=e2865]
+                  - group [ref=e2867]:
+                    - generic [ref=e2868]:
+                      - link [ref=e2869] [cursor=pointer]:
+                        - /url: https://www.booking.com/searchresults.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&dest_id=1576611&dest_type=hotel&nflt=ht_id%3D201%3Bht_id%3D213%3Bht_id%3D219%3Bht_id%3D220%3Bht_id%3D228%3Bht_id%3D229%3Bht_id%3D230%3Bht_id%3D232%3Bht_id%3D208%3Bht_id%3D209%3Bht_id%3D210%3Bht_id%3D212%3Bht_id%3D214%3Bht_id%3D215%3Bht_id%3D216%3Bht_id%3D222%3Bht_id%3D223%3Bht_id%3D224%3Bht_id%3D227&highlighted_hotels=1576611
+                        - generic [ref=e2874]:
+                          - generic [ref=e2875]:
+                            - generic [ref=e2876]:
+                              - heading [level=3] [ref=e2877]: Le Copacabana Riviera
+                              - generic [ref=e2879]: Fabron, France, Nice
+                            - generic [ref=e2881]:
+                              - generic [ref=e2882]: "8.5"
+                              - generic [ref=e2883]: "8.5"
+                              - generic [ref=e2884]: Very Good
+                              - generic [ref=e2885]:
+                                - generic [ref=e2886]: Very Good
+                                - generic [ref=e2887]: 83 reviews
+                          - generic [ref=e2890]:
+                            - generic [ref=e2891]: Starting from
+                            - generic [ref=e2893]: ₹ 28,084
+                            - generic [ref=e2894]: Price ₹ 28,084
+                      - button [ref=e2900] [cursor=pointer]:
+                        - img [ref=e2903]
+                - button [ref=e2905] [cursor=pointer]:
+                  - img [ref=e2908]
+          - generic [ref=e2920]:
+            - heading [level=2] [ref=e2922]: Travel more, spend less
+            - generic [ref=e2927]:
+              - heading [level=3] [ref=e2928]: Sign in, save money
+              - generic [ref=e2929]: Save 10% or more at participating properties – just look for the blue Genius label
+              - generic [ref=e2930]:
+                - link [ref=e2931] [cursor=pointer]:
+                  - /url: https://account.booking.com/auth/oauth2?client_id=vO1Kblk7xX9tUn2cpZLS&redirect_uri=https%3A%2F%2Fsecure.booking.com%2Flogin.html%3Fop%3Doauth_return&response_type=code&lang=en-us&aid=304142&bkng_action=index&state=UtcB57K8KQS22yheOzhK707H7yVHjAAmyBidXn7ePYYUl1K8PRDr90a60PQNZKZnv_dOy0ziFZSkMvYb28s0uQiMwoIpylaZIzvVp5Ni6kD-Zwb3EXA3Zv8nf5Zx81mkCJh1Lt7kTa0ymaTH16oLRz2S8yNivlax0jM3TYq5a-gsJywuMwUk_w1YgmhLbn3Hm85yZuOaMTtF1ShCFK7T3vzr-_bKnP27wd4ZzJZCg_AVpnD-ZYnaOohZuFRgGEyoqlsJgFB1H0sEPAzJQDmgQbBWzJ11YZHwl-s%3D*eyJpZCI6ImluZGV4In0%3D
+                  - generic [ref=e2932]: Sign in
+                - link [ref=e2933] [cursor=pointer]:
+                  - /url: https://account.booking.com/auth/oauth2?client_id=vO1Kblk7xX9tUn2cpZLS&redirect_uri=https%3A%2F%2Fsecure.booking.com%2Flogin.html%3Fop%3Doauth_return&response_type=code&lang=en-us&aid=304142&bkng_action=index&state=UtcB57K8KQS22yheOzhK707H7yVHjAAmyBidXn7ePYYUl1K8PRDr90a60PQNZKZnv_dOy0ziFZSkMvYb28s0uQiMwoIpylaZIzvVp5Ni6kD-Zwb3EXA3Zv8nf5Zx81mkCJh1Lt7kTa0ymaTH16oLRz2S8yNivlax0jM3TYq5a-gsJywuMwUk_w1YgmhLbn3Hm85yZuOaMTtF1ShCFK7T3vzr-_bKnP27wd4ZzJZCg_AVpnD-ZYnaOohZuFRgGEyoqlsJgFB1H0sEPAzJQDmgQbBWzJ11YZHwl-s%3D*eyJpZCI6ImluZGV4In0%3D
+                  - generic [ref=e2934]: Register
+          - generic [ref=e2942]:
+            - heading [level=2] [ref=e2944]: Popular with travelers from India
+            - navigation [ref=e2945]:
+              - tablist [ref=e2947]:
+                - tab [selected] [ref=e2948] [cursor=pointer]:
+                  - generic [ref=e2950]: Domestic cities
+                - tab [ref=e2951] [cursor=pointer]:
+                  - generic [ref=e2953]: International cities
+                - tab [ref=e2954] [cursor=pointer]:
+                  - generic [ref=e2956]: Regions
+                - tab [ref=e2957] [cursor=pointer]:
+                  - generic [ref=e2959]: Countries
+                - tab [ref=e2960] [cursor=pointer]:
+                  - generic [ref=e2962]: Places to stay
+              - tabpanel [ref=e2964]:
+                - generic [ref=e2965]:
+                  - list [ref=e2966]:
+                    - listitem [ref=e2967]:
+                      - link [ref=e2971] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/udagamandalam.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e2972]: Ooty hotels
+                    - listitem [ref=e2973]:
+                      - link [ref=e2977] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/hyderabad.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e2978]: Hyderabad hotels
+                    - listitem [ref=e2979]:
+                      - link [ref=e2983] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/jaipur.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e2984]: Jaipur hotels
+                    - listitem [ref=e2985]:
+                      - link [ref=e2989] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/puri.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e2990]: Puri hotels
+                    - listitem [ref=e2991]:
+                      - link [ref=e2995] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/cochin.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e2996]: Cochin hotels
+                    - listitem [ref=e2997]:
+                      - link [ref=e3001] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/munnar.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3002]: Munnar hotels
+                    - listitem [ref=e3003]:
+                      - link [ref=e3007] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/bombay.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3008]: Mumbai hotels
+                    - listitem [ref=e3009]:
+                      - link [ref=e3013] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/bengaluru.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3014]: Bangalore hotels
+                    - listitem [ref=e3015]:
+                      - link [ref=e3019] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/udaipur.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3020]: Udaipur hotels
+                    - listitem [ref=e3021]:
+                      - link [ref=e3025] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/benares.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3026]: Varanasi hotels
+                    - listitem [ref=e3027]:
+                      - link [ref=e3031] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/srinagar.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3032]: Srinagar hotels
+                    - listitem [ref=e3033]:
+                      - link [ref=e3037] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/rishikesh.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3038]: Rishīkesh hotels
+                    - listitem [ref=e3039]:
+                      - link [ref=e3043] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/hampi.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3044]: Hampi hotels
+                    - listitem [ref=e3045]:
+                      - link [ref=e3049] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/pondicherry.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3050]: Pondicherry hotels
+                    - listitem [ref=e3051]:
+                      - link [ref=e3055] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/varkkallai.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3056]: Varkala hotels
+                    - listitem [ref=e3057]:
+                      - link [ref=e3061] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/alleppey.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3062]: Alleppey hotels
+                    - listitem [ref=e3063]:
+                      - link [ref=e3067] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/simla.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3068]: Shimla hotels
+                    - listitem [ref=e3069]:
+                      - link [ref=e3073] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/naini-tal.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3074]: Nainital hotels
+                    - listitem [ref=e3075]:
+                      - link [ref=e3079] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/mangalore.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3080]: Mangalore hotels
+                    - listitem [ref=e3081]:
+                      - link [ref=e3085] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/lonavale.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3086]: Lonavala hotels
+                    - listitem [ref=e3087]:
+                      - link [ref=e3091] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/ahmedabad.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3092]: Ahmedabad hotels
+                    - listitem [ref=e3093]:
+                      - link [ref=e3097] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/ayodhya.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3098]: Ayodhya hotels
+                    - listitem [ref=e3099]:
+                      - link [ref=e3103] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/calcutta.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3104]: Kolkata hotels
+                    - listitem [ref=e3105]:
+                      - link [ref=e3109] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/alibaug.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3110]: Alibaug hotels
+                    - listitem [ref=e3111]:
+                      - link [ref=e3115] [cursor=pointer]:
+                        - /url: https://www.booking.com/city/in/tiruvannamalai.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                        - generic [ref=e3116]: Tiruvannāmalai hotels
+                  - button [ref=e3118] [cursor=pointer]:
+                    - img [ref=e3121]
+                    - generic [ref=e3123]: Show more
+      - contentinfo [ref=e3135]:
+        - navigation [ref=e3138]:
+          - list [ref=e3139]:
+            - listitem [ref=e3140]:
+              - link [ref=e3141] [cursor=pointer]:
+                - /url: https://www.booking.com/country.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3143]: Countries
+              - text: .
+            - listitem [ref=e3144]:
+              - link [ref=e3145] [cursor=pointer]:
+                - /url: https://www.booking.com/region.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3147]: Regions
+              - text: .
+            - listitem [ref=e3148]:
+              - link [ref=e3149] [cursor=pointer]:
+                - /url: https://www.booking.com/city.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3151]: Cities
+              - text: .
+            - listitem [ref=e3152]:
+              - link [ref=e3153] [cursor=pointer]:
+                - /url: https://www.booking.com/district.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3155]: Districts
+              - text: .
+            - listitem [ref=e3156]:
+              - link [ref=e3157] [cursor=pointer]:
+                - /url: https://www.booking.com/airport.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3159]: Airports
+              - text: .
+            - listitem [ref=e3160]:
+              - link [ref=e3161] [cursor=pointer]:
+                - /url: https://www.booking.com/hotel/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3163]: Hotels
+              - text: .
+            - listitem [ref=e3164]:
+              - link [ref=e3165] [cursor=pointer]:
+                - /url: https://www.booking.com/landmark.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3167]: Places of interest
+              - text: .
+            - listitem [ref=e3168]:
+              - link [ref=e3169] [cursor=pointer]:
+                - /url: https://www.booking.com/booking-home/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3171]: Vacation Homes
+              - text: .
+            - listitem [ref=e3172]:
+              - link [ref=e3173] [cursor=pointer]:
+                - /url: https://www.booking.com/apartments/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3175]: Apartments
+              - text: .
+            - listitem [ref=e3176]:
+              - link [ref=e3177] [cursor=pointer]:
+                - /url: https://www.booking.com/resorts/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3179]: Resorts
+              - text: .
+            - listitem [ref=e3180]:
+              - link [ref=e3181] [cursor=pointer]:
+                - /url: https://www.booking.com/villas/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3183]: Villas
+              - text: .
+            - listitem [ref=e3184]:
+              - link [ref=e3185] [cursor=pointer]:
+                - /url: https://www.booking.com/hostels/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3187]: Hostels
+              - text: .
+            - listitem [ref=e3188]:
+              - link [ref=e3189] [cursor=pointer]:
+                - /url: https://www.booking.com/bed-and-breakfast/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3191]: B&Bs
+              - text: .
+            - listitem [ref=e3192]:
+              - link [ref=e3193] [cursor=pointer]:
+                - /url: https://www.booking.com/guest-house/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3195]: Guest Houses
+              - text: .
+            - listitem [ref=e3196]:
+              - link [ref=e3197] [cursor=pointer]:
+                - /url: https://www.booking.com/accommodations.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3199]: Unique places to stay
+              - text: .
+            - listitem [ref=e3200]:
+              - link [ref=e3201] [cursor=pointer]:
+                - /url: https://www.booking.com/destination.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3203]: All destinations
+              - text: .
+            - listitem [ref=e3204]:
+              - link [ref=e3205] [cursor=pointer]:
+                - /url: https://www.booking.com/flights/sitemap.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3207]: All flight destinations
+              - text: .
+            - listitem [ref=e3208]:
+              - link [ref=e3209] [cursor=pointer]:
+                - /url: https://www.booking.com/cars/sitemap.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3211]: All car rental locations
+              - text: .
+            - listitem [ref=e3212]:
+              - link [ref=e3213] [cursor=pointer]:
+                - /url: https://www.booking.com/holidays/sitemap.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3215]: All vacation destinations
+              - text: .
+            - listitem [ref=e3216]:
+              - link [ref=e3217] [cursor=pointer]:
+                - /url: https://www.booking.com/guides/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3219]: Guides
+              - text: .
+            - listitem [ref=e3220]:
+              - link [ref=e3221] [cursor=pointer]:
+                - /url: https://www.booking.com/discover.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3223]: Discover
+              - text: .
+            - listitem [ref=e3224]:
+              - link [ref=e3225] [cursor=pointer]:
+                - /url: https://www.booking.com/extended-stays/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                - generic [ref=e3227]: Discover monthly stays
+        - generic [ref=e3229]:
+          - generic [ref=e3230]:
+            - heading [level=3] [ref=e3232]: Support
+            - list [ref=e3233]:
+              - listitem [ref=e3234]:
+                - link [ref=e3236] [cursor=pointer]:
+                  - /url: https://secure.booking.com/content/cs.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3237]: Manage your trips
+              - listitem [ref=e3238]:
+                - link [ref=e3240] [cursor=pointer]:
+                  - /url: https://secure.booking.com/help.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3241]: Contact Customer Service
+              - listitem [ref=e3242]:
+                - link [ref=e3244] [cursor=pointer]:
+                  - /url: https://www.booking.com/trust_and_safety.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3245]: Safety Resource Center
+          - generic [ref=e3246]:
+            - heading [level=3] [ref=e3248]: Discover
+            - list [ref=e3249]:
+              - listitem [ref=e3250]:
+                - link [ref=e3252] [cursor=pointer]:
+                  - /url: https://www.booking.com/genius.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3253]: Genius loyalty program
+              - listitem [ref=e3254]:
+                - link [ref=e3256] [cursor=pointer]:
+                  - /url: https://www.booking.com/deals/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3257]: Seasonal and holiday deals
+              - listitem [ref=e3258]:
+                - link [ref=e3260] [cursor=pointer]:
+                  - /url: https://www.booking.com/articles.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3261]: Travel articles
+              - listitem [ref=e3262]:
+                - link [ref=e3264] [cursor=pointer]:
+                  - /url: https://business.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3265]: Booking.com for Business
+              - listitem [ref=e3266]:
+                - link [ref=e3268] [cursor=pointer]:
+                  - /url: https://www.booking.com/traveller-awards/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3269]: Traveller Review Awards
+              - listitem [ref=e3270]:
+                - link [ref=e3272] [cursor=pointer]:
+                  - /url: https://www.booking.com/cars/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3273]: Car rental
+              - listitem [ref=e3274]:
+                - link [ref=e3276] [cursor=pointer]:
+                  - /url: https://booking.com/pxgo?lang=en-us&aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&token=UmFuZG9tSVYkc2RlIyh9YWDUtbaQciWiGSxolLfIVpai0cxXlLaKQ5R4dY8mur4w6eIFEBrOPrD0-e4kU68vUaiCSaeRB_D-MT8ogKy_YJvXb_msC5R5vX9NXVL4j42-47Fau48hIl-yLdQs_jglgdGZ1nneU_Db3H6EejNnFbhTLgo8r5PDbt__5374dIApjmQejQPMoCc_qDjwQKgS1vCMN2DXaIU3cuIHlNSJFIsG9UkvdDslqM0lmmUf7ChRBETNhAtrSsb4q9e1SlgRyD3ET0rKch9Jmz5TDzxxLICHsIxRXuCjT2asv7mH4lec_iCaBUbhqyLSfZ-p9jAqpi9i-YkuaTuh-ACBSr_RgQl1hpad7EThhdi0fxn1i6nQB-jrR8sfCz4n2zVY4-EMIUAvCwoNMz-3sZZWmQoKQDi3IJ3BnJ5eMj1NHVRsZjlLMZD4ujOSNL_oXTImBSJG6vEXpF5zHyB2Sm8Vyl17jTdUOX5vMiyjpfuYBZjcq3CnITYDrWXOV1ZuOK-XNGmmjg&url=https%3A%2F%2Fbooking.kayak.com%2Fin%3Fsid%3D84e001a37652bf00ab7223d9e0c784e5%26mc%3DINR%26bdclc%3Den-us%26p%3Dfooter_link%26a%3Dbdc%252Ffooter_link
+                  - generic [ref=e3277]: Flight finder
+              - listitem [ref=e3278]:
+                - link [ref=e3280] [cursor=pointer]:
+                  - /url: https://www.opentable.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&ref=16087
+                  - generic [ref=e3281]: Restaurant reservations
+              - listitem [ref=e3282]:
+                - link [ref=e3284] [cursor=pointer]:
+                  - /url: https://www.booking.com/affiliate-program/v2/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5&utm_campaign=booking-footer&utm_content=travel-agents-link&utm_medium=referral&utm_source=booking.com
+                  - generic [ref=e3285]: Booking.com for Travel Agents
+          - generic [ref=e3286]:
+            - heading [level=3] [ref=e3288]: Terms and settings
+            - list [ref=e3289]:
+              - listitem [ref=e3290]:
+                - link [ref=e3292] [cursor=pointer]:
+                  - /url: https://www.booking.com/content/privacy.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3293]: Privacy Notice
+              - listitem [ref=e3294]:
+                - link [ref=e3296] [cursor=pointer]:
+                  - /url: https://www.booking.com/content/terms.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3297]: Terms of Service
+              - listitem [ref=e3298]:
+                - link [ref=e3300] [cursor=pointer]:
+                  - /url: https://www.booking.com/content/accessibility_statement.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3301]: Accessibility Statement
+              - listitem [ref=e3302]:
+                - link [ref=e3304] [cursor=pointer]:
+                  - /url: https://secure.booking.com/content/complaints.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3305]: Grievance officer
+              - listitem [ref=e3306]:
+                - link [ref=e3308] [cursor=pointer]:
+                  - /url: https://www.bookingholdings.com/modern-slavery-statement/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                  - generic [ref=e3309]: Modern Slavery Statement
+              - listitem [ref=e3310]:
+                - link [ref=e3312] [cursor=pointer]:
+                  - /url: https://www.bookingholdings.com/about/compliance-and-ethics/human-rights/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                  - generic [ref=e3313]: Human Rights Statement
+          - generic [ref=e3314]:
+            - heading [level=3] [ref=e3316]: Partners
+            - list [ref=e3317]:
+              - listitem [ref=e3318]:
+                - link [ref=e3320] [cursor=pointer]:
+                  - /url: https://admin.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5&utm_campaign=login_footer_v0&utm_medium=frontend&utm_source=extranet_login_footer
+                  - generic [ref=e3321]: Extranet login
+              - listitem [ref=e3322]:
+                - link [ref=e3324] [cursor=pointer]:
+                  - /url: https://partner.booking.com/en-us?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5&utm_campaign=footer_list&utm_medium=frontend_footer&utm_source=booking.com
+                  - generic [ref=e3325]: Partner help
+              - listitem [ref=e3326]:
+                - link [ref=e3328] [cursor=pointer]:
+                  - /url: https://join.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&lang=en-us&sid=84e001a37652bf00ab7223d9e0c784e5&utm_medium=frontend&utm_source=footer_menu
+                  - generic [ref=e3329]: List your property
+              - listitem [ref=e3330]:
+                - link [ref=e3332] [cursor=pointer]:
+                  - /url: https://www.booking.com/affiliate-program/v2/index.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5&utm_campaign=booking-footer&utm_content=become-an-affiliate-link&utm_medium=referral&utm_source=booking.com
+                  - generic [ref=e3333]: Become an affiliate
+          - generic [ref=e3334]:
+            - heading [level=3] [ref=e3336]: About
+            - list [ref=e3337]:
+              - listitem [ref=e3338]:
+                - link [ref=e3340] [cursor=pointer]:
+                  - /url: https://www.booking.com/content/about.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3341]: About Booking.com
+              - listitem [ref=e3342]:
+                - link [ref=e3344] [cursor=pointer]:
+                  - /url: https://www.booking.com/content/how_we_work.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3345]: How We Work
+              - listitem [ref=e3346]:
+                - link [ref=e3348] [cursor=pointer]:
+                  - /url: https://sustainability.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                  - generic [ref=e3349]: Sustainability
+              - listitem [ref=e3350]:
+                - link [ref=e3352] [cursor=pointer]:
+                  - /url: https://news.booking.com/en-in
+                  - generic [ref=e3353]: Press center
+              - listitem [ref=e3354]:
+                - link [ref=e3356] [cursor=pointer]:
+                  - /url: https://careers.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                  - generic [ref=e3357]: Careers
+              - listitem [ref=e3358]:
+                - link [ref=e3360] [cursor=pointer]:
+                  - /url: https://www.bookingholdings.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB
+                  - generic [ref=e3361]: Investor relations
+              - listitem [ref=e3362]:
+                - link [ref=e3364] [cursor=pointer]:
+                  - /url: https://www.booking.com/content/contact-us.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3365]: Corporate contact
+              - listitem [ref=e3366]:
+                - link [ref=e3368] [cursor=pointer]:
+                  - /url: https://www.booking.com/content-moderation-policy/overview-page.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqqB5tAGwAIB0gIkZGU1NDc3OWQtOTA5MC00MmU4LTlhOTctMWQzMjIwZDY3OWI32AIB4AIB&sid=84e001a37652bf00ab7223d9e0c784e5
+                  - generic [ref=e3369]: Content guidelines and reporting
+        - generic [ref=e3371]:
+          - generic [ref=e3372]:
+            - button [ref=e3374] [cursor=pointer]
+            - button [ref=e3379] [cursor=pointer]:
+              - generic [ref=e3380]: INR
+          - separator [ref=e3381]
+          - generic [ref=e3382]:
+            - generic [ref=e3384]: Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services.
+            - generic [ref=e3385]: Copyright © 1996–2026 Booking.com™. All rights reserved.
+          - generic [ref=e3386]:
+            - img [ref=e3387]:
+              - img [ref=e3388]
+            - img [ref=e3390]:
+              - img [ref=e3391]
+            - img [ref=e3394]:
+              - img [ref=e3395]
+            - img [ref=e3409]:
+              - img [ref=e3410]
+            - img [ref=e3418]:
+              - img [ref=e3419]
+  - generic [ref=e3423]:
+    - dialog "Window offering discounts of 10% or more when you sign in to Booking.com":
+      - generic [ref=e3424]:
+        - generic [ref=e3425]:
+          - button "Dismiss sign-in info." [active] [ref=e3428] [cursor=pointer]:
+            - img [ref=e3431]
+          - generic [ref=e3434]:
+            - img "blue Genius logo" [ref=e3436]:
+              - img [ref=e3437]
+            - heading "Sign in, save money" [level=2] [ref=e3447]:
+              - generic [ref=e3448]: Sign in, save money
+            - paragraph [ref=e3449]: Sign in to save 10% or more with a free Booking.com membership
+        - link "Sign in or register" [ref=e3453] [cursor=pointer]:
+          - /url: https://account.booking.com/auth/oauth2?client_id=vO1Kblk7xX9tUn2cpZLS&redirect_uri=https%3A%2F%2Fsecure.booking.com%2Flogin.html%3Fop%3Doauth_return&response_type=code&lang=en-us&aid=304142&bkng_action=index&prompt=signin&state=UtcB57K8KQS22yheOzhK707H7yVHjAAmyBidXn7ePYYUl1K8PRDr90a60PQNZKZnv_dOy0ziFZSkMvYb28s0uQiMwoIpylaZIzvVp5Ni6kD-Zwb3EXA3Zv8nf5Zx81mkCJh1Lt7kTa0ymaTH16oLRz2S8yNivlax0jM3TYq5a-gsJywuMwUk_w1YgmhLbn3Hm85yZuOaMTtF1ShCFK7T3vzr-_bKnP27wd4ZzJZCg_AVpnD-ZYnaOohZuFRgGEyoqlsJgFB1H0sEPAzJQDmgQbBWzJ11YZHwl-s%3D*eyJpZCI6Imdlbml1c19pbmRleF9zaGVldCJ9
+          - generic [ref=e3454]: Sign in or register
+```
+
+# Test source
+
+```ts
+  1   | // This test demonstrates how to handle autosuggest dropdowns in Playwright.
+  2   | // The test navigates to Flipkart, enters a search term, captures the suggested options, 
+  3   | // and selects a specific option from the dropdown.
+  4   | import { test, expect, Locator } from "@playwright/test"
+  5   | 
+  6   | test("Autosuggest dropdown", async ({ page }) => {
+  7   | 
+  8   |     await page.goto("https://www.flipkart.com/");
+  9   | 
+  10  |     await page.locator("input[name='q']").fill("smart");  // Search text
+  11  |     await page.waitForTimeout(5000);
+  12  | 
+  13  |     // Get all the suggested options --> Ctrl+Shift+P  on DOM -->emulate focused page
+  14  |     const options: Locator = page.locator("ul>li");
+  15  | 
+  16  |     const count = await options.count();
+  17  |     console.log("Number of suggested options:", count);  //8
+  18  | 
+  19  |     // printing all the suggested options in the console
+  20  |     console.log("5 th option:", await options.nth(5).innerText());
+  21  |     console.log("Printing all the auto suggestions.....")
+  22  |     for (let i = 0; i < count; i++) {
+  23  |         //console.log(await options.nth(i).innerText());
+  24  |         console.log(await options.nth(i).textContent());
+  25  |     }
+  26  | 
+  27  |     //select/click on the smartphone option
+  28  |     for (let i = 0; i < count; i++) {
+  29  |         const text = await options.nth(i).innerText();
+  30  |         if (text === 'smartphone') {
+  31  |             options.nth(i).click();
+  32  |             break;
+  33  |         }
+  34  | 
+  35  |     }
+  36  | 
+  37  |     await page.waitForTimeout(3000);
+  38  | 
+  39  | })
+  40  | 
+  41  | test('Booking.com Date Picker Test - Check-in and Check-out', async ({ page }) => {
+  42  |   await page.goto('https://www.booking.com/');
+  43  | 
+  44  |   // Click on the date picker field to open calendar
+  45  |   await page.getByTestId('searchbox-dates-container').click();
+  46  | 
+  47  |   // ==== Check-in Date Selection ====
+  48  |   let checkinYear: string = "2026";
+  49  |   let checkinMonth: string = "June";
+  50  |   let checkinDay: string = "20";
+  51  | 
+  52  |   // Navigate through the calendar to find the desired check-in month and year
+  53  |   while (true) {
+> 54  |     const checkInMonthYear = await page.locator("h3[aria-live='polite']").nth(0).innerText();
+      |                                                                                  ^ Error: locator.innerText: Test timeout of 30000ms exceeded.
+  55  |     const currentMonth = checkInMonthYear.split(" ")[0];    //February 2026
+  56  |     const currentYear = checkInMonthYear.split(" ")[1];
+  57  | 
+  58  |     if (currentMonth === checkinMonth && currentYear === checkinYear) {
+  59  |        break;
+  60  |     } 
+  61  |     else {
+  62  |       await page.locator('button[aria-label="Next month"]').click();
+  63  |     }
+  64  |   }
+  65  |   // Select the specific check-in date
+  66  |   let allDates = await page.locator('table.b8fcb0c66a tbody').nth(0).locator('td').all();
+  67  |   let checkinDateSelected = false;
+  68  | 
+  69  |   for (let date of allDates) {
+  70  |     const dateText = await date.innerText();
+  71  |     if (dateText === checkinDay) {
+  72  |       await date.click();
+  73  |       checkinDateSelected = true;
+  74  |       break;
+  75  |     }
+  76  |   }
+  77  | 
+  78  |   // Assertion to confirm check-in date was selected
+  79  |   expect(checkinDateSelected).toBeTruthy();
+  80  | 
+  81  |   // ==== Check-out Date Selection ====
+  82  |   let checkoutYear: string = "2026";
+  83  |   let checkoutMonth: string = "July";
+  84  |   let checkoutDay: string = "25";
+  85  | 
+  86  |   // Navigate to the required check-out month and year
+  87  |   while (true) {
+  88  |     const checkOutMonthYear = await page.locator("h3[aria-live='polite']").nth(1).innerText();
+  89  |     const currentMonth = checkOutMonthYear.split(" ")[0];
+  90  |     const currentYear = checkOutMonthYear.split(" ")[1];
+  91  | 
+  92  |     if (currentMonth === checkoutMonth && currentYear === checkoutYear) {
+  93  |       break;
+  94  |     } else {
+  95  |       await page.locator('button[aria-label="Next month"]').click();
+  96  |     }
+  97  |   }
+  98  |   // Select the specific check-out date
+  99  |   allDates = await page.locator('table.b8fcb0c66a tbody').nth(1).locator('td').all();
+  100 |   let checkoutDateSelected = false;
+  101 | 
+  102 |   for (let date of allDates) {
+  103 |     const dateText = await date.innerText();
+  104 |     if (dateText === checkoutDay) {
+  105 |       await date.click();
+  106 |       checkoutDateSelected = true;
+  107 |       break;
+  108 |     }
+  109 |   }
+  110 |   // Assertion to confirm check-out date was selected
+  111 |   expect(checkoutDateSelected).toBeTruthy();
+  112 | 
+  113 |   await page.waitForTimeout(5000); // just to visually observe the result during test run (optional)
+  114 | });
+  115 | 
+  116 | test("Bootstrap hidden dropdown", async ({ page }) => {
+  117 | 
+  118 |   await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+  119 | 
+  120 |   //Login steps
+  121 |   await page.locator('input[name="username"]').fill('Admin');
+  122 |   await page.locator('input[name="password"]').fill('admin123');
+  123 |   await page.locator('button[type="submit"]').click();
+  124 | 
+  125 |   //click on the PIM
+  126 |   await page.getByText('PIM').click();
+  127 | 
+  128 |   //click on Job TiTLE Dropdown
+  129 |   await page.locator('form i').nth(2).click();
+  130 |   await page.waitForTimeout(3000);
+  131 | 
+  132 |   // capture all the options from dropdown and count
+  133 |   const options: Locator = page.locator("div[role='listbox'] span");
+  134 |   const count: number = await options.count();
+  135 |   console.log("Number of options in a dropdown:", count);
+  136 | 
+  137 |   // Print all the options
+  138 |   console.log("All the text contenst:", await options.allTextContents());
+  139 |   console.log("Pring all the options.....")
+  140 |   for (let i = 0; i < count; i++) {
+  141 |     //console.log(await options.nth(i).innerText());
+  142 |     console.log(await options.nth(i).textContent());
+  143 |   }
+  144 | 
+  145 |   //Select/click on option
+  146 |   for (let i = 0; i < count; i++) {
+  147 |     const text = await options.nth(i).innerText();
+  148 |     if (text === 'Automaton Tester') {
+  149 |       await options.nth(i).click();
+  150 |       break;
+  151 |     }
+  152 |   }
+  153 |   // await page.waitForTimeout(5000);
+  154 | })
+```

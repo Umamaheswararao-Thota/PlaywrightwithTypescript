@@ -1,0 +1,3 @@
+Number of pages created: 2
+Title of the Parent page: Automation Testing Practice
+Title of the Child page: SDET-QA Blog

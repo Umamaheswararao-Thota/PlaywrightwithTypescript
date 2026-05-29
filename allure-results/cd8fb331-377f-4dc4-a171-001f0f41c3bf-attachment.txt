@@ -1,0 +1,15 @@
+Cookie added!
+Retrieved cookie details: {
+  name: 'MyCookie',
+  value: '123456',
+  domain: 'www.automationpractice.pl',
+  path: '/',
+  expires: -1,
+  httpOnly: false,
+  secure: false,
+  sameSite: 'Lax'
+}
+Total number of cookies created: 1
+Printing all the cookies...
+MyCookie : 123456
+Number of cookies after deletion: 0

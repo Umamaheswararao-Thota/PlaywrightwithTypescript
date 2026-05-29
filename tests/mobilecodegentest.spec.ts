@@ -12,7 +12,7 @@ test.use({
   ...devices['iPhone 15 Pro'], // iPhone 15,14,Pro Max,Pixel 4, 3
 });
 
-test.only('test', async ({ page }) => {
+test('test', async ({ page }) => {
   await page.goto('https://playwright.dev/');
   // assertions
   await expect(page).toHaveURL('https://playwright.dev/');

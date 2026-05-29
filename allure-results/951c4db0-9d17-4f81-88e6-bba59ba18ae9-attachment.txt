@@ -1,0 +1,12 @@
+First Computer product:  Build your own cheap computer
+N-th Computer product:  Build your own computer
+All computer related product names: [
+  'Build your own cheap computer',
+  'Build your own computer',
+  'Build your own expensive computer',
+  'Simple Computer'
+]
+Build your own cheap computer
+Build your own computer
+Build your own expensive computer
+Simple Computer

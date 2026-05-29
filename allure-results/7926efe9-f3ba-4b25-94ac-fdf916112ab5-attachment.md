@@ -1,0 +1,156 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: APiautomation.spec.ts >> Multiple PUT requests
+- Location: tests\APiautomation.spec.ts:253:1
+
+# Error details
+
+```
+Error: apiRequestContext.put: getaddrinfo ENOTFOUND api.example.com
+Call log:
+  - → PUT https://api.example.com/users/1
+    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.7727.15 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+    - Authorization: Bearer YOUR_TOKEN
+    - Content-Type: application/json
+    - content-length: 19
+
+```
+
+# Test source
+
+```ts
+  170 | 
+  171 | //2. request.fetch():
+  172 | /* The fetch(): method is the most versatile way to make requests. 
+  173 | Unlike shorthand methods like get() or post(), --> 'fetch()' allows you to manually specify 
+  174 | the HTTP method (GET,POST,PUT,DELETE,etc.) as an option. */
+  175 | // Key Features:
+  176 | /* Method flexibility: Can perform any HTTP verb.
+  177 | Customization: Easily pass headers, query params, and request data.
+  178 | Context sharing: It automatically includes cookies and credentials if the request object was 
+  179 |                  created from a specific BrowserContext. */
+  180 | test('General fetch request', async ({ request }) => {
+  181 |   const response = await request.fetch('https://example.com', {
+  182 |     method: 'POST',
+  183 |     data: {
+  184 |       name: 'New Item',
+  185 |       price: 100
+  186 |     },
+  187 |     headers: {
+  188 |       'Content-Type': 'application/json'
+  189 |     }
+  190 |   });
+  191 | 
+  192 |   expect(response.status()).toBe(201);
+  193 | });
+  194 | 
+  195 | 
+  196 | 
+  197 | 
+  198 | 
+  199 | 
+  200 | 
+  201 | 
+  202 | 
+  203 | 
+  204 | 
+  205 | 
+  206 | 
+  207 | 
+  208 | 
+  209 | 
+  210 | 
+  211 | 
+  212 | 
+  213 | 
+  214 | 
+  215 | 
+  216 | 
+  217 | 
+  218 | 
+  219 | 
+  220 | 
+  221 | 
+  222 | 
+  223 | 
+  224 | 
+  225 | // put multiple requests
+  226 | // To improve performance, use Promise.all() to fire multiple requests simultaneously. 
+  227 | // This is ideal when the requests are independent
+  228 | test('parallel PUT requests', async ({ request }) => {
+  229 |    const urls = [
+  230 |       'https://example.com',
+  231 |       'https://example.com',
+  232 |       'https://example.com'
+  233 |    ];
+  234 | 
+  235 |    // Map URLs to PUT request promises
+  236 |    const putRequests = urls.map((url, index) =>
+  237 |       request.put(url, {
+  238 |          data: { name: `Bulk Update ${index + 1}` }
+  239 |       })
+  240 |    );
+  241 | 
+  242 |    // Wait for all requests to complete
+  243 |    const responses = await Promise.all(putRequests);
+  244 | 
+  245 |    // Validate all responses
+  246 |    for (const response of responses) {
+  247 |       expect(response.ok()).toBeTruthy();
+  248 |    }
+  249 |    
+  250 | });
+  251 | 
+  252 | // put multiple requests using bear token authentication
+  253 | test('Multiple PUT requests', async () => {
+  254 |   const apiContext = await request.newContext({
+  255 |     baseURL: 'https://api.example.com',
+  256 |     extraHTTPHeaders: {
+  257 |       Authorization: 'Bearer YOUR_TOKEN',
+  258 |       'Content-Type': 'application/json',
+  259 |     },
+  260 |   });
+  261 | 
+  262 |   const payloads = [
+  263 |     { id: 1, name: 'User One' },
+  264 |     { id: 2, name: 'User Two' },
+  265 |     { id: 3, name: 'User Three' },
+  266 |   ];
+  267 | 
+  268 |   const responses = await Promise.all(
+  269 |     payloads.map((payload) =>
+> 270 |       apiContext.put(`/users/${payload.id}`, {
+      |                  ^ Error: apiRequestContext.put: getaddrinfo ENOTFOUND api.example.com
+  271 |         data: {
+  272 |           name: payload.name,
+  273 |         },
+  274 |       })
+  275 |     )
+  276 |   );
+  277 | 
+  278 |   // Validate responses
+  279 |   for (const response of responses) {
+  280 |     expect(response.ok()).toBeTruthy();
+  281 |     const body = await response.json();
+  282 |     console.log(body);
+  283 |   }
+  284 | 
+  285 |     await apiContext.dispose();
+  286 | });
+  287 | 
+  288 |  // Best Practice:
+  289 |  // 1. Use Promise.all() for independent API calls.
+  290 |  // 2. Use sequential await loops when requests depend on previous responses.
+  291 |  // 3. Reuse a single APIRequestContext instead of creating one per request.
+  292 |  // 4. Add throttling if the API has rate limits.
+  293 | 
+  294 | 
+```

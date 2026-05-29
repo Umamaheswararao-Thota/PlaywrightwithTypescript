@@ -1,0 +1,6 @@
+🌍 Global beforeAll: setting up test data or environment...
+🔄 Global beforeEach: runs before every test across all suites
+➡️ Going to account page (assuming already logged in)
+🔍 Verifying secure page content
+✅ Global afterEach: runs after every test across all suites
+🧹 Global afterAll: cleaning up global stuff after all suites are done.

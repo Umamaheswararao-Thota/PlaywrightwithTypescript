@@ -1,0 +1,8 @@
+[
+  locator('.product-title').first(),
+  locator('.product-title').nth(1),
+  locator('.product-title').nth(2),
+  locator('.product-title').nth(3),
+  locator('.product-title').nth(4),
+  locator('.product-title').nth(5)
+]

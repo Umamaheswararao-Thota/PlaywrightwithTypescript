@@ -1,0 +1,4 @@
+🌍 Global beforeAll: setting up test data or environment...
+🔄 Global beforeEach: runs before every test across all suites
+Number of products: 9
+✅ Global afterEach: runs after every test across all suites

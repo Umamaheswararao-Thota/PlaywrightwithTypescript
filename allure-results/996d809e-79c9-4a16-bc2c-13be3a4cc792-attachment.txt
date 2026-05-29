@@ -1,0 +1,12 @@
+Available devices: [
+  'Blackberry PlayBook',
+  'Blackberry PlayBook landscape',
+  'BlackBerry Z30',
+  'BlackBerry Z30 landscape',
+  'Galaxy Note 3',
+  'Galaxy Note 3 landscape',
+  'Galaxy Note II',
+  'Galaxy Note II landscape',
+  'Galaxy S III',
+  'Galaxy S III landscape'
+]

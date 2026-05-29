@@ -1,0 +1,8 @@
+👉 Login suite setup — maybe launch a mock server or prepare login data
+🔄 Global beforeEach: runs before every test across all suites
+➡️ Navigating to login page
+↩️ Checking if logout button exists...
+🚪 Logged out successfully
+✅ Global afterEach: runs after every test across all suites
+👈 Login suite teardown — cleanup login stuff
+🧹 Global afterAll: cleaning up global stuff after all suites are done.

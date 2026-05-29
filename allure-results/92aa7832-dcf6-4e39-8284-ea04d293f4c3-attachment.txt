@@ -1,0 +1,2 @@
+🔄 Global beforeEach: runs before every test across all suites
+✅ Global afterEach: runs after every test across all suites

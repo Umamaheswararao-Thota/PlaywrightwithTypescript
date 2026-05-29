@@ -1,0 +1,12 @@
+{
+  date: 'Fri, 29 May 2026 12:00:41 GMT',
+  'content-type': 'text/html',
+  connection: 'keep-alive',
+  server: 'cloudflare',
+  'last-modified': 'Thu, 28 May 2026 04:54:11 GMT',
+  allow: 'GET, HEAD',
+  age: '6584',
+  'cf-cache-status': 'HIT',
+  'content-encoding': 'br',
+  'cf-ray': 'a03557133f2d3106-HYD'
+}

@@ -1,0 +1,4 @@
+Number of rows in a table: 4
+CPU Load of Chrome: 5.8%
+Chrome CPU load from yellow box: Chrome CPU: 5.8%
+CPU load of Chrome is equal.
