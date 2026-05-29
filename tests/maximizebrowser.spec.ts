@@ -1,9 +1,8 @@
-// Maximize Browser Window
+// Maximize Browser window 
 
 import { test, expect } from '@playwright/test'
 // Maximize Browser page window
 test('Maximize Browser', async ({ page }) => {
-
     // Navigate to the SauceDemo login page
     await page.goto('https://www.saucedemo.com/');
     // Viewport - set browser size
@@ -21,6 +20,4 @@ test('Maximize Browser', async ({ page }) => {
     // Logout
     await page.getByRole('link', { name: 'Logout' }).click();
 
-
-}
-)
+});
