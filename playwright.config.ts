@@ -31,7 +31,7 @@ export default defineConfig({
     //['json',{outputFile: 'my-report.json'}], 
     //['junit',{outputFile: 'my-result.xml'}], 
      ['html'],
-     ['allure-playwright',{ outputFolder: 'allure-results' }],
+     //['allure-playwright',{ outputFolder: 'allure-results' }],
   ],
   
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */

@@ -1,16 +1,16 @@
 // Accessibility testing in Playwright with axe-core:
-/*
-1) Playwright can be used to test your application for many types of accessibility issues.
-Examples:
-    Missing or Improper ALT Text for Images
-    Poor Color Contrast
-    Missing Form Labels
-    Keyboard Navigation Issues
 
-Every website should follow WCAG guidelines.
+// 1) Playwright can be used to test your application for many types of accessibility issues.
+/* Examples:
+   1. Missing or Improper ALT Text for Images
+   2. Poor Color Contrast
+   3. Missing Form Labels
+   4. Keyboard Navigation Issues
+
+2.Every website should follow WCAG guidelines.
     - Web Content Accessibility Guidelines (WCAG) 
 
-Install @axe-core/playwright: 
+3.Install @axe-core/playwright: 
     npm install @axe-core/playwright
 
 https://www.npmjs.com/package/@axe-core/playwright
@@ -20,7 +20,6 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 test("accessibility test", async ({ page }, testInfo) => {
-
     //await page.goto('https://demowebshop.tricentis.com/');
     await page.goto('https://www.w3.org/');
 

@@ -6,7 +6,7 @@
 // either dialog.accept() or dialog.dismiss() it.
 import { test, expect } from "@playwright/test";
 
-// Simple Dialog
+// Simple Dialog 
 test("Simple Dialog @Smoke", async ({ page }) => {
     await page.goto('https://testautomationpractice.blogspot.com/');
     // Register a dialog handler
@@ -19,9 +19,9 @@ test("Simple Dialog @Smoke", async ({ page }) => {
     });
     await page.locator("#alertBtn").click(); // Opens dialog
     //await page.waitForTimeout(5000);
-})
+});
     
-// Confirmation Dialog
+// Confirmation Dialog 
 test("Confirmation Dialog @Sanity", async ({ page }) => {
     await page.goto('https://testautomationpractice.blogspot.com/');
     // Register a dialog handler
@@ -39,7 +39,7 @@ test("Confirmation Dialog @Sanity", async ({ page }) => {
     //await expect(page.locator("#demo")).toHaveText("You pressed Cancel!");
     await expect(page.locator("#demo")).toHaveText("You pressed OK!");
     // await page.waitForTimeout(5000);
-})
+});
 
 // Prompt dialog
 test("Prompt Dialog @Regression", async ({ page }) => {
@@ -59,4 +59,4 @@ test("Prompt Dialog @Regression", async ({ page }) => {
     console.log("Output text:", text);
     await expect(page.locator("#demo")).toHaveText("Hello John! How are you today?");
     // await page.waitForTimeout(5000);
-})
+});

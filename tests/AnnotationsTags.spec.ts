@@ -123,11 +123,11 @@ test.describe('Group2', async () => {
     npx playwright test tests/tagging.spec.ts --grep "@regression"
 
 4. Run tests which are belongs to both sanity & regression
-npx playwright test tests/tagging.spec.ts --grep "(?=.*@smoke)(?=.*@sanity)(?=.*@regression)"
+   npx playwright test tests/tagging.spec.ts --grep "(?=.*@smoke)(?=.*@sanity)(?=.*@regression)"
 
-(?=.*@smoke) - This is a positive lookahead that checks if the test has the @smoke tag.
-(?=.*@sanity) - This is another positive lookahead that checks if the test has the @sanity tag.
-(?=.*@regression) - This is a positive lookahead that checks if the test has the @regression tag.
+(?=.*@smoke) - This is a positive lookahead that checks if the test has the '@smoke' tag.
+(?=.*@sanity) - This is another positive lookahead that checks if the test has the '@sanity' tag.
+(?=.*@regression) - This is a positive lookahead that checks if the test has the '@regression' tag.
 
 (?=.*@smoke)
 (?=.*@sanity)
@@ -145,12 +145,13 @@ npx playwright test tests/tagging.spec.ts --grep "(?=.*@smoke)(?=.*@sanity)(?=.*
     
 */
 // import { test, expect } from '@playwright/test';
-/*
+// @smoke, @sanity, @regression are tags used to categorize tests based on their purpose and scope.
+// These tags help in organizing and running specific subsets of tests based on testing needs.
 test('@sanity @regresion Check title of the home page', async ({ page }) => {
   await page.goto('https://www.google.com/');
   await expect(page).toHaveTitle('Google');
 });
-*/
+
 // test with smoke tag
 test('Check address of the home page', { tag: '@smoke' }, async ({ page }) => {
   await page.goto('https://www.google.com/');

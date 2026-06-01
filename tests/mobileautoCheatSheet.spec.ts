@@ -4,8 +4,9 @@
 // Basic Imports:
 // import { test, devices, expect } from '@playwright/test';
 // import { SauceMobilePage } from './pages/SauceMobilePage';
-// Device configuration: const android = devices['Pixel 5'];
-  //  const iPhone = devices['iPhone 12'];
+// Device configuration: 
+// const android = devices['Pixel 5'];
+// const iPhone = devices['iPhone 12'];
 
 // Test Structure:
 /* test.describe('Mobile Test Suite', () => {
@@ -147,7 +148,6 @@ A: Three main causes:
 3. Element still animating → Wait with assertions
  */
 /* Q: How do you handle flaky tests?
-A:
 • Use auto-waiting assertions (expect().toBeVisible())
 • Close overlays before interactions
 • Enable retries: test.describe.configure({ retries: 2 })
@@ -159,7 +159,6 @@ A: hasTouch: true enables touch events (touchstart,touchend).Without it,touch ev
    won't fire and you'll miss mobile-specific bugs. */
 /*
 Q: Explain the Page Object Model benefits.
-A:
 • Centralized locator management (change once, fix everywhere)
 • Reusable methods across tests
 • Improved readability (app.login() vs raw selectors)

@@ -1,7 +1,6 @@
 /*
 Most of the time, Playwright will automatically scroll for you before doing any actions. 
 Therefore, you do not need to scroll explicitly.
-
 */
 import { test, expect } from '@playwright/test';
 

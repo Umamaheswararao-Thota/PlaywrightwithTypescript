@@ -26,7 +26,7 @@ test('browser settings', async () => {
     await page.setViewportSize({ width: 1520, height: 1080 });// maximize the page by setting size
     //Minimize the page : (Not Directly Supported)
     // Simulate minimize
-    //await page.setViewportSize({ width: 1, height: 1 });
+    await page.setViewportSize({ width: 1, height: 1 });
     await page.goto("https://www.google.com/");
     //await page.goto("https://expired.badssl.com/");
     console.log("title of the page:", await page.title());
