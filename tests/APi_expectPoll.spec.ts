@@ -61,8 +61,7 @@ test('wait for lazy loaded items', async ({ page }) => {
   });
 });
 
-// API Polling Example: use toPass() to poll an API endpoint until it returns a specific 
-  // status or value
+// API Polling Example: use toPass() to poll an API endpoint until it returns a specific status or value
   test('poll API until status is 200', async ({ request }) => {
   await expect(async () => {
     const response = await request.get('https://example.com');
@@ -71,4 +70,6 @@ test('wait for lazy loaded items', async ({ page }) => {
   }).toPass({
     timeout: 30_000, // 30 second total timeout
   });
+
 });
+

@@ -17,7 +17,7 @@ test('API request best practices', async ({ request }) => {
    expect(response.ok()).toBeTruthy();
 });
 
-// GET Request
+// GET Request - to fetch data from server
 test('Using GET Request', async ({ request }) => {
 
    // GET request 
@@ -36,7 +36,7 @@ test('Using GET Request', async ({ request }) => {
 }
 )
 
-// DELETE Request
+// DELETE Request - to delete data from server
 test('Using DELETE Request', async ({ request }) => {
 
    // DELETE request 
@@ -52,7 +52,7 @@ test('Using DELETE Request', async ({ request }) => {
 }
 )
 
-// POST Request
+// POST Request - to create data on the server
 test('Using POST Request', async ({ request }) => {
 
    // POST request 
@@ -74,7 +74,7 @@ test('Using POST Request', async ({ request }) => {
 
 })
 
-// PATCH Request
+// PATCH Request - to update data on the server
 test('Using PATCH Request', async ({ request }) => {
 
    // PATCH request 
@@ -96,7 +96,7 @@ test('Using PATCH Request', async ({ request }) => {
 
 });
 
-// PUT Request
+// PUT Request - to update data on the server
 test('Using PUT Request', async ({ request }) => {
 
    // PUT request 
@@ -151,13 +151,14 @@ test('Using PUT Multiple Requests', async ({ request }) => {
   }
 });
 
- /* In Pw,'request.head()' & 'request.fetch()' are methods used within an APIRequestContext 
+ /* The 'request.head()' & 'request.fetch()' are methods used within an APIRequestContext 
  to perform server-side HTTP requests. These methods allow you to interact with APIs directly 
  without needing a browser. */
+
  //1. request.head()
-/* The head(): method sends an HTTP HEAD request. 
-It is identical to a GET request except that the server must not return a message body. 
-This is useful for:
+ // The head(): method sends an HTTP HEAD request. 
+ /*It is identical to a GET request except that the server must not return a message body. 
+  This is useful for:
 1.Checking if a resource exists.
 2.Retrieving metadata(headers)like Content-Length/Last-Modified without downloading the entire File. */
 test('Check resource metadata', async ({ request }) => {
@@ -169,9 +170,9 @@ test('Check resource metadata', async ({ request }) => {
 });
 
 //2. request.fetch():
-/* The fetch(): method is the most versatile way to make requests. 
-Unlike shorthand methods like get() or post(), --> 'fetch()' allows you to manually specify 
-the HTTP method (GET,POST,PUT,DELETE,etc.) as an option. */
+// The fetch(): method is the most versatile way to make requests. 
+/* Unlike shorthand methods like get() or post(), --> 'fetch()' allows you to manually specify 
+   the HTTP method (GET,POST,PUT,DELETE,etc.) as an option. */
 // Key Features:
 /* Method flexibility: Can perform any HTTP verb.
 Customization: Easily pass headers, query params, and request data.
