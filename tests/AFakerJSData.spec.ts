@@ -7,22 +7,22 @@ import { faker } from '@faker-js/faker';
 import { fakerEN_IN } from '@faker-js/faker';
 
 // Usage: Generates fresh data every run, Avoids duplicate data,
- // no manual preparation, Dood for dynamic testing
+// no manual preparation, Dood for dynamic testing
 test('Generating Random Testdata using FakerJS ', async ({ page }) => {
-   // generate Random names
-    console.log(faker.person.firstName())
-  
+  // generate Random names
+  console.log(faker.person.firstName());
+
   // generate Indian names
-  // console.log(fakerEN_IN.person.firstName())
+  console.log(fakerEN_IN.person.firstName());
 
-   // generate Phone number
-  //console.log(fakerEN_IN.phone.number())
+  // generate Phone number
+  console.log(fakerEN_IN.phone.number());
 
-   // generate location/state names
-  // console.log(fakerEN_IN.location.state())
+  // generate location/state names
+  console.log(fakerEN_IN.location.state());
 
   await page.goto('https://testautomationpractice.blogspot.com/p/playwrightpractice.html');
-  
-  await page.getByLabel('Email Address:').fill(fakerEN_IN.person.firstName())
+
+  await page.getByLabel('Email Address:').fill(fakerEN_IN.person.firstName());
 
 });

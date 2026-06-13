@@ -49,8 +49,12 @@ export abstract class BasePage {
 }
 
 /* Best Practices for TypeScript:
-1. Keep Assertions in Tests: Page objects should generally handle interactions, while assertions remain in the test logic to keep objects general-purpose.
-2. Use Fixtures: Playwright allow you to define page objects as fixtures, which automatically handles initialization and cleanup for every test.
-3. Atomic Actions: Each method in a page object should perform one logical task (e.g., fillEmail vs loginAndVerifySettings) to remain modular.
-4. Type Safety: Leverage TypeScript's interfaces and types to ensure locators and method parameters are correctly handled during development 
+1. Keep Assertions in Tests: Page objects should generally handle interactions, while assertions 
+   remain in the test logic to keep objects general-purpose.
+2. Use Fixtures: Playwright allow you to define page objects as fixtures, which automatically 
+   handles initialization and cleanup for every test.
+3. Atomic Actions: Each method in a page object should perform one logical task 
+   (e.g., fillEmail vs loginAndVerifySettings) to remain modular.
+4. Type Safety: Leverage TypeScript's interfaces and types to ensure locators and method parameters 
+    are correctly handled during development. 
  */

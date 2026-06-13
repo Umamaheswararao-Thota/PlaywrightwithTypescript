@@ -21,18 +21,16 @@ test("Verify CSS Locators", async ({ page }) => {
     await page.goto("https://demowebshop.tricentis.com/");
 
     // tag#id
-
-    //const searchbox:Locator= page.locator("input#small-searchterms");
-    //await searchbox.fill("T-Shirts");
+     const searchbox:Locator= page.locator("input#small-searchterms");
+      await searchbox.fill("T-Shirts");
 
     //await expect(page.locator("input#small-searchterms")).toBeVisible();
     //await page.locator("input#small-searchterms").fill("T-Shirts");
     //await page.locator("#small-searchterms").fill("T-Shirts");
 
     //tag.class
-
     //await page.locator("input.search-box-text").fill("T-Shirts");
-    //await page.locator(".search-box-text").fill("T-Shirts");
+     await page.locator(".search-box-text").fill("T-Shirts");
 
     //tag[attribute=value]
     //await page.locator("input[name=q]").fill("T-Shirts");
@@ -42,7 +40,7 @@ test("Verify CSS Locators", async ({ page }) => {
     //await page.locator("input.search-box-text[value='Search store']").fill("T-Shirts");
     await page.locator(".search-box-text[value='Search store']").fill("T-Shirts");
 
-    await page.waitForTimeout(5000);
+    // await page.waitForTimeout(5000);
 
     /*the locator.filter() method allows you to refine a set of matched elements by applying specific criteria. 
       This is particularly useful when dealing with lists, tables,or repeated components where you need to 
@@ -57,7 +55,7 @@ test("Verify CSS Locators", async ({ page }) => {
       visible: Limits the selection to only elements that are currently visible on the page 
                (introduced in recent updates).  */
 
-      // Examples in TypeScript
+      // Examples in TypeScript:
       // 1. Filter by Text
       // Find a specific row in a list or table that contains a unique identifier:
       // Finds a list item containing the text "Product ABC"
@@ -129,7 +127,7 @@ test('Exploring CSS Selectors', async ({ page }) => {
     await page.getByText('Installation').nth(-1).textContent();
     await page.locator('css=button:visible').first().click();
     // first(),last(),    
-    /*  nth(0) selects the first element.
+    /* nth(0) selects the first element.
      nth(1) selects the second element.
      nth(-1) selects the last element.
      nth(-2) selects the second to last element. */

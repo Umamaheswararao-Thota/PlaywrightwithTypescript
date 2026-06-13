@@ -6,7 +6,7 @@ test('Maximize Browser', async ({ page }) => {
     // Navigate to the SauceDemo login page
     await page.goto('https://www.saucedemo.com/');
     // Viewport - set browser size
-    await page.setViewportSize({ width: 1536, height: 816 });
+    await page.setViewportSize({ width: 1920, height: 1080 });
     // Username 
     await page.getByRole('textbox', { name: 'Username' }).fill('standard_user');
     // Password
