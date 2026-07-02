@@ -619,7 +619,6 @@ body: JSON.stringify({ data: 'mocked' })
 */
 
 // Key Methods:
-
 /* route.fulfill(): Provides a custom response to the request.
    route.abort(): Immediately cancels the request.
    route.continue(): Continues the request, optionally with modifications.
