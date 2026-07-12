@@ -189,7 +189,6 @@ test('General fetch request', async ({ request }) => {
       'Content-Type': 'application/json'
     }
   });
-
   expect(response.status()).toBe(201);
 });
 
