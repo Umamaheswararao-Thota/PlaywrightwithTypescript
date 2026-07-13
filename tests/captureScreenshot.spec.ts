@@ -90,12 +90,7 @@ test('Using Timeout', async ({ page }) => {
     // Navigate to the Playwright dev page
     await page.goto('https://playwright.dev/');
     // Slow loading pages, heavy UI rendering
-    await page.screenshot({
-        path: 'screenshots/timeout.png',
-        timeout: 30000,
-
-    });
-
+    await page.screenshot({path: 'screenshots/timeout.png',timeout: 30000,});
 }
 )
 // Using Animations

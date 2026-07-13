@@ -11,7 +11,7 @@ test("Comparing methods", async ({ page }) => {
 
     //console.log(await products.nth(1).innerText()); //14.1-inch Laptop
     //console.log(await products.nth(1).textContent());
-    /*
+    
      const count=await products.count();
  
      for(let i=0;i<count;i++)
@@ -26,25 +26,17 @@ test("Comparing methods", async ({ page }) => {
          console.log(productName?.trim());
  
      }
-  */
-
 
     //2)  allInnerText() Vs allTextContent()
-
-    /*
     console.log("**** Comparing allInnerText() Vs allTextContent() *****")
-        
-    //const productNames: string[]=await products.allInnerTexts()
-    //console.log("Product Names captured by allInnerText(): ", productNames)
-    
+    const productNamess: string[]=await products.allInnerTexts()
+    console.log("Product Names captured by allInnerText(): ", productNamess)
     const productNames: string[]=await products.allTextContents()
     console.log("Product Names captured by allTextContent(): ", productNames)
     
     const productNamesTrimmed:string[]=productNames.map(text=>text.trim());
     console.log("Product Names after trimmed: ", productNamesTrimmed)
     
-    */
-
     // 3) all() - converts Locator----> Locator[]
     //Returns array of locators
     //Returns array of locators (Stores locators of products)/Converts Locator to array 
