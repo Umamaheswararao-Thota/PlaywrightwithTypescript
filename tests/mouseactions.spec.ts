@@ -103,16 +103,6 @@ test('Drag and drop', async ({ page }) => {
 
     // Press $ sign on keyboard
     await page.getByRole('textbox').press('$');
+});
 
-
-
-
-
-
-
-
-
-
-
-})
-
+    
