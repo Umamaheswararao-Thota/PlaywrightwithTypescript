@@ -20,7 +20,7 @@ test("handle Popups", async ({ browser }) => {
     const allPopupWindows = context.pages(); // Returns array of pages
     console.log("Number of pages/windows:", allPopupWindows.length); //3
 
-    // console.log(allPopupWindows[0].url()); // returns url of main page/parent
+     // console.log(allPopupWindows[0].url()); // returns url of main page/parent
     // console.log(allPopupWindows[1].url()) //https://www.selenium.dev/
     // console.log(allPopupWindows[2].url()) //https://playwright.dev/ 
 
